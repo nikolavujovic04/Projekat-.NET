@@ -1,4 +1,4 @@
-﻿namespace Magacin
+﻿namespace Domain
 {
     public class Artikal
     {
