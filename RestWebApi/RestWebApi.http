@@ -1,3 +1,19 @@
 @RestWebApi_HostAddress = http://localhost:5030
 
+### Azuriranje stanja jednog artikla (204, ili 404 ako sifra ne postoji)
+PUT {{RestWebApi_HostAddress}}/api/artikli/TEST001/stanje
+Content-Type: application/json
+
+{
+  "kolicina": 25
+}
+
+### Negativna kolicina (400)
+PUT {{RestWebApi_HostAddress}}/api/artikli/TEST001/stanje
+Content-Type: application/json
+
+{
+  "kolicina": -3
+}
+
 ###
