@@ -14,24 +14,22 @@ namespace Infrastructure
 
         protected override void OnModelCreating(ModelBuilder modelBuilder)
         {
-            modelBuilder.Entity<Artikal>(a =>
-            {
-                a.ToTable("Artikli", t =>
-                    t.HasCheckConstraint("CK_Artikli_StanjeNaLageru", "[StanjeNaLageru] >= 0"));
+            modelBuilder.Entity<Artikal>()
+                .ToTable("Artikli", t => t.HasCheckConstraint("CK_Artikli_StanjeNaLageru", "[StanjeNaLageru] >= 0"));
 
-                a.Property(x => x.Sifra)
-                    .IsRequired()
-                    .HasMaxLength(50);
+            modelBuilder.Entity<Artikal>()
+                .Property(a => a.Sifra)
+                .HasMaxLength(50);
 
-                // Oba endpointa (PUT i batch POST) traze artikal po sifri,
-                // pa bez indeksa svaka pretraga skenira celu tabelu.
-                a.HasIndex(x => x.Sifra)
-                    .IsUnique();
+            // Oba endpointa (PUT i batch POST) traze artikal po sifri,
+            // pa bez indeksa svaka pretraga skenira celu tabelu.
+            modelBuilder.Entity<Artikal>()
+                .HasIndex(a => a.Sifra)
+                .IsUnique();
 
-                a.Property(x => x.Naziv)
-                    .IsRequired()
-                    .HasMaxLength(200);
-            });
+            modelBuilder.Entity<Artikal>()
+                .Property(a => a.Naziv)
+                .HasMaxLength(200);
         }
     }
 }
