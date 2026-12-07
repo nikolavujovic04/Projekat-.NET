@@ -11,5 +11,8 @@
 
         // Trenutna kolicina na lageru (u komadima), ne sme biti negativna.
         public int StanjeNaLageru { get; set; }
+
+        public int KategorijaId { get; set; }
+        public Kategorija Kategorija { get; set; }
     }
 }

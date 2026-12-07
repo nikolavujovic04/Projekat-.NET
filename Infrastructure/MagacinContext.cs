@@ -6,6 +6,7 @@ namespace Infrastructure
     public class MagacinContext : DbContext
     {
         public DbSet<Artikal> Artikli { get; set; }
+        public DbSet<Kategorija> Kategorije { get; set; }
 
         protected override void OnConfiguring(DbContextOptionsBuilder optionsBuilder)
         {
@@ -30,6 +31,21 @@ namespace Infrastructure
             modelBuilder.Entity<Artikal>()
                 .Property(a => a.Naziv)
                 .HasMaxLength(200);
+
+            modelBuilder.Entity<Kategorija>()
+                .Property(k => k.Naziv)
+                .HasMaxLength(100);
+
+            // Dve kategorije sa istim nazivom bile bi dvosmislene
+            modelBuilder.Entity<Kategorija>()
+                .HasIndex(k => k.Naziv)
+                .IsUnique();
+
+            modelBuilder.Entity<Artikal>()
+                .HasOne(a => a.Kategorija) //Artikal
+                .WithMany(k => k.Artikli) // Kategorija
+                .HasForeignKey(a => a.KategorijaId) //Artikal
+                .OnDelete(DeleteBehavior.Restrict); // kategorija se ne brise dok ima artikala
         }
     }
 }

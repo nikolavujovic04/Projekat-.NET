@@ -29,6 +29,9 @@ namespace Infrastructure.Migrations
 
                     SqlServerPropertyBuilderExtensions.UseIdentityColumn(b.Property<int>("Id"));
 
+                    b.Property<int>("KategorijaId")
+                        .HasColumnType("int");
+
                     b.Property<string>("Naziv")
                         .IsRequired()
                         .HasMaxLength(200)
@@ -44,6 +47,8 @@ namespace Infrastructure.Migrations
 
                     b.HasKey("Id");
 
+                    b.HasIndex("KategorijaId");
+
                     b.HasIndex("Sifra")
                         .IsUnique();
 
@@ -51,6 +56,43 @@ namespace Infrastructure.Migrations
                         {
                             t.HasCheckConstraint("CK_Artikli_StanjeNaLageru", "[StanjeNaLageru] >= 0");
                         });
+                });
+
+            modelBuilder.Entity("Domain.Kategorija", b =>
+                {
+                    b.Property<int>("Id")
+                        .ValueGeneratedOnAdd()
+                        .HasColumnType("int");
+
+                    SqlServerPropertyBuilderExtensions.UseIdentityColumn(b.Property<int>("Id"));
+
+                    b.Property<string>("Naziv")
+                        .IsRequired()
+                        .HasMaxLength(100)
+                        .HasColumnType("nvarchar(100)");
+
+                    b.HasKey("Id");
+
+                    b.HasIndex("Naziv")
+                        .IsUnique();
+
+                    b.ToTable("Kategorije");
+                });
+
+            modelBuilder.Entity("Domain.Artikal", b =>
+                {
+                    b.HasOne("Domain.Kategorija", "Kategorija")
+                        .WithMany("Artikli")
+                        .HasForeignKey("KategorijaId")
+                        .OnDelete(DeleteBehavior.Restrict)
+                        .IsRequired();
+
+                    b.Navigation("Kategorija");
+                });
+
+            modelBuilder.Entity("Domain.Kategorija", b =>
+                {
+                    b.Navigation("Artikli");
                 });
 #pragma warning restore 612, 618
         }
