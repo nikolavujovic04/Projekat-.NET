@@ -23,6 +23,7 @@ namespace RestWebApi.Controllers
             await sender.Send(new AzurirajStanjeCommand
             {
                 Sifra = sifra,
+                PopisId = dto.PopisId,
                 Kolicina = dto.Kolicina
             });
             return NoContent();

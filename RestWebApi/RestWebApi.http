@@ -1,22 +1,27 @@
 @RestWebApi_HostAddress = http://localhost:5030
 
-### Azuriranje stanja jednog artikla (204)
+### 1. Otvaranje popisa (201, vraca Id popisa)
+POST {{RestWebApi_HostAddress}}/api/popisi
+
+### 2. Jedna stavka popisa: upisuje stavku i menja stanje (204)
 PUT {{RestWebApi_HostAddress}}/api/artikli/TEST001/stanje
 Content-Type: application/json
 
 {
+  "popisId": 1,
   "kolicina": 25
 }
 
-### Nepostojeca sifra (404 - NotFoundException)
+### Nepostojeca sifra ili popis (404 - NotFoundException)
 PUT {{RestWebApi_HostAddress}}/api/artikli/NEPOSTOJI/stanje
 Content-Type: application/json
 
 {
+  "popisId": 1,
   "kolicina": 5
 }
 
-### Negativna kolicina (400 - FluentValidation)
+### Negativna kolicina, bez popisa (400 - FluentValidation)
 PUT {{RestWebApi_HostAddress}}/api/artikli/TEST001/stanje
 Content-Type: application/json
 
