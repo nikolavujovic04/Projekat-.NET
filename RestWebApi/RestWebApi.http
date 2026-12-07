@@ -56,3 +56,14 @@ Content-Type: application/json
 }
 
 ###
+
+### Artikal po sifri (200 ili 404)
+GET {{RestWebApi_HostAddress}}/api/artikli/8600000000017
+
+### Pretraga artikala (oba filtra su opciona)
+GET {{RestWebApi_HostAddress}}/api/artikli?naziv=Artikal 12&kategorijaId=3
+
+### Popis sa stavkama (200 ili 404)
+GET {{RestWebApi_HostAddress}}/api/popisi/1
+
+###

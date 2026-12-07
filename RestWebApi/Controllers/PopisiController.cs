@@ -1,4 +1,5 @@
 using Application.Popisi.Commands;
+using Application.Popisi.Queries;
 using MediatR;
 using Microsoft.AspNetCore.Mvc;
 
@@ -20,6 +21,20 @@ namespace RestWebApi.Controllers
         {
             int id = await sender.Send(new KreirajPopisCommand());
             return Created($"api/popisi/{id}", new { Id = id });
+        }
+
+        [HttpGet("{id}")] // api/popisi/1
+        public async Task<IActionResult> GetById([FromRoute] int id)
+        {
+            var p = await sender.Send(new GetPopisByIdQuery
+            {
+                PopisId = id
+            });
+            if (p == null)
+            {
+                return NotFound();
+            }
+            return Ok(p);
         }
     }
 }

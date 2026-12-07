@@ -1,5 +1,6 @@
 using Application.Artikli;
 using Application.Artikli.Commands;
+using Application.Artikli.Queries;
 using MediatR;
 using Microsoft.AspNetCore.Mvc;
 
@@ -14,6 +15,26 @@ namespace RestWebApi.Controllers
         public ArtikliController(ISender sender)
         {
             this.sender = sender;
+        }
+
+        [HttpGet] // api/artikli?naziv=Artikal 1&kategorijaId=2
+        public async Task<IActionResult> SearchArtikli([FromQuery] SearchArtikliQuery query)
+        {
+            return Ok(await sender.Send(query));
+        }
+
+        [HttpGet("{sifra}")] // api/artikli/8600000000017
+        public async Task<IActionResult> GetBySifra([FromRoute] string sifra)
+        {
+            var a = await sender.Send(new GetArtikalBySifraQuery
+            {
+                Sifra = sifra
+            });
+            if (a == null)
+            {
+                return NotFound();
+            }
+            return Ok(a);
         }
 
         [HttpPut("{sifra}/stanje")] // api/artikli/8600000000017/stanje
