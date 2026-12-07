@@ -30,3 +30,29 @@ Content-Type: application/json
 }
 
 ###
+
+### Batch: cela lista u jednom zahtevu (204)
+POST {{RestWebApi_HostAddress}}/api/artikli/popis
+Content-Type: application/json
+
+{
+  "popisId": 1,
+  "stavke": [
+    { "sifra": "8600000000017", "kolicina": 9 },
+    { "sifra": "8600000000024", "kolicina": 4 }
+  ]
+}
+
+### Batch sa nepostojecom sifrom (404, nista se ne upisuje)
+POST {{RestWebApi_HostAddress}}/api/artikli/popis
+Content-Type: application/json
+
+{
+  "popisId": 1,
+  "stavke": [
+    { "sifra": "8600000000017", "kolicina": 9 },
+    { "sifra": "NEPOSTOJI", "kolicina": 1 }
+  ]
+}
+
+###

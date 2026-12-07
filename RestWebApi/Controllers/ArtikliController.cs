@@ -28,5 +28,13 @@ namespace RestWebApi.Controllers
             });
             return NoContent();
         }
+
+        [HttpPost("popis")] // api/artikli/popis
+        public async Task<IActionResult> UnesiPopis([FromBody] UnesiPopisCommand cmd)
+        {
+            // Cela lista u jednom zahtevu; greske (404, 400) obradjuje GlobalExceptionHandler
+            await sender.Send(cmd);
+            return NoContent();
+        }
     }
 }
