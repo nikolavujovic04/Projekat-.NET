@@ -7,6 +7,7 @@ namespace Infrastructure
     {
         public DbSet<Artikal> Artikli { get; set; }
         public DbSet<Kategorija> Kategorije { get; set; }
+        public DbSet<Popis> Popisi { get; set; }
 
         protected override void OnConfiguring(DbContextOptionsBuilder optionsBuilder)
         {
@@ -46,6 +47,21 @@ namespace Infrastructure
                 .WithMany(k => k.Artikli) // Kategorija
                 .HasForeignKey(a => a.KategorijaId) //Artikal
                 .OnDelete(DeleteBehavior.Restrict); // kategorija se ne brise dok ima artikala
+
+            modelBuilder.Entity<Popis>()
+                .HasMany(p => p.Artikli)
+                .WithMany()
+                .UsingEntity<StavkaPopisa>(mb =>
+                {
+                    mb.HasKey(sp => new { sp.PopisId, sp.ArtikalId });
+                    mb.HasOne(sp => sp.Popis)
+                    .WithMany(p => p.Stavke)
+                    .HasForeignKey(sp => sp.PopisId);
+
+                    mb.HasOne(sp => sp.Artikal)
+                    .WithMany()
+                    .HasForeignKey(sp => sp.ArtikalId);
+                });
         }
     }
 }
