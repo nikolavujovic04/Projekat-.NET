@@ -63,21 +63,32 @@ namespace Application.Artikli.Commands
                 throw new NotFoundException($"Popis {request.PopisId} ne postoji.");
             }
 
-            // Sve-ili-nista: sifre koje ne postoje skupljamo, pa ako ih ima ne upisujemo nista
-            var nepostojeceSifre = new List<string>();
+            var sifre = request.Stavke.Select(s => s.Sifra).ToList();
+
+            // 1. upit: svi artikli iz liste odjednom (WHERE Sifra IN (...)), umesto upita po stavci.
+            // Recnik (sifra -> artikal) sluzi da u petlji artikal nadjemo u memoriji, bez baze.
+            var artikli = await context.Artikli
+                .Where(a => sifre.Contains(a.Sifra))
+                .ToDictionaryAsync(a => a.Sifra);
+
+            // Sve-ili-nista: ako i jedna sifra ne postoji, ne upisujemo nista
+            var nepostojeceSifre = sifre.Where(s => !artikli.ContainsKey(s)).ToList();
+            if (nepostojeceSifre.Count > 0)
+            {
+                throw new NotFoundException($"Artikli sa siframa {string.Join(", ", nepostojeceSifre)} ne postoje. Popis nije upisan.");
+            }
+
+            // 2. upit: stavke koje vec postoje u ovom popisu (ArtikalId -> stavka)
+            var postojeceStavke = await context.Set<StavkaPopisa>()
+                .Where(sp => sp.PopisId == request.PopisId)
+                .ToDictionaryAsync(sp => sp.ArtikalId);
 
             foreach (var s in request.Stavke)
             {
-                var artikal = await context.Artikli.SingleOrDefaultAsync(a => a.Sifra == s.Sifra);
-                if (artikal == null)
-                {
-                    nepostojeceSifre.Add(s.Sifra);
-                    continue;
-                }
+                var artikal = artikli[s.Sifra];
 
                 // Isto kao kod PUT-a: ako je artikal vec skeniran u ovom popisu, ispravljamo kolicinu
-                var stavka = await context.Set<StavkaPopisa>().FindAsync(request.PopisId, artikal.Id);
-                if (stavka == null)
+                if (!postojeceStavke.TryGetValue(artikal.Id, out var stavka))
                 {
                     context.Set<StavkaPopisa>().Add(new StavkaPopisa
                     {
@@ -93,12 +104,6 @@ namespace Application.Artikli.Commands
                 }
 
                 artikal.StanjeNaLageru = s.Kolicina;
-            }
-
-            if (nepostojeceSifre.Count > 0)
-            {
-                // Izmene su samo u memoriji (SaveChanges nije pozvan), pa se u bazu ne upisuje nista
-                throw new NotFoundException($"Artikli sa siframa {string.Join(", ", nepostojeceSifre)} ne postoje. Popis nije upisan.");
             }
 
             // Cela lista = jedan poziv SaveChanges (jedna transakcija)
