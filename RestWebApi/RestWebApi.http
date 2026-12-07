@@ -1,6 +1,6 @@
 @RestWebApi_HostAddress = http://localhost:5030
 
-### Azuriranje stanja jednog artikla (204, ili 404 ako sifra ne postoji)
+### Azuriranje stanja jednog artikla (204)
 PUT {{RestWebApi_HostAddress}}/api/artikli/TEST001/stanje
 Content-Type: application/json
 
@@ -8,7 +8,15 @@ Content-Type: application/json
   "kolicina": 25
 }
 
-### Negativna kolicina (400)
+### Nepostojeca sifra (404 - NotFoundException)
+PUT {{RestWebApi_HostAddress}}/api/artikli/NEPOSTOJI/stanje
+Content-Type: application/json
+
+{
+  "kolicina": 5
+}
+
+### Negativna kolicina (400 - FluentValidation)
 PUT {{RestWebApi_HostAddress}}/api/artikli/TEST001/stanje
 Content-Type: application/json
 
