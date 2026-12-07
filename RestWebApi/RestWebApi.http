@@ -67,3 +67,16 @@ GET {{RestWebApi_HostAddress}}/api/artikli?naziv=Artikal 12&kategorijaId=3
 GET {{RestWebApi_HostAddress}}/api/popisi/1
 
 ###
+
+### Sve kategorije sa brojem artikala
+GET {{RestWebApi_HostAddress}}/api/kategorije
+
+### Nova kategorija (201; isti naziv ponovo -> 400 "Kategorija vec postoji")
+POST {{RestWebApi_HostAddress}}/api/kategorije
+Content-Type: application/json
+
+{
+  "naziv": "Alati"
+}
+
+###

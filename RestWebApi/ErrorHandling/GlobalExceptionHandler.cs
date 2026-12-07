@@ -16,6 +16,15 @@ namespace RestWebApi.ErrorHandling
                     ).ExecuteAsync(httpContext);
                 return true;
             }
+            if (exception is KategorijaVecPostojiException ex)
+            {
+                await Results.Problem(
+                    title: "Kategorija vec postoji",
+                    detail: ex.Message,
+                    statusCode: StatusCodes.Status400BadRequest
+                    ).ExecuteAsync(httpContext);
+                return true;
+            }
             if (exception is FluentValidation.ValidationException valex)
             {
                 var errors = valex.Errors
