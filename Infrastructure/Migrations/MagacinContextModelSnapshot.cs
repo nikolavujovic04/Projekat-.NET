@@ -57,6 +57,4008 @@ namespace Infrastructure.Migrations
                         {
                             t.HasCheckConstraint("CK_Artikli_StanjeNaLageru", "[StanjeNaLageru] >= 0");
                         });
+
+                    b.HasData(
+                        new
+                        {
+                            Id = 1,
+                            KategorijaId = 2,
+                            Naziv = "Artikal 1",
+                            Sifra = "8600000000001",
+                            StanjeNaLageru = 100
+                        },
+                        new
+                        {
+                            Id = 2,
+                            KategorijaId = 3,
+                            Naziv = "Artikal 2",
+                            Sifra = "8600000000002",
+                            StanjeNaLageru = 100
+                        },
+                        new
+                        {
+                            Id = 3,
+                            KategorijaId = 4,
+                            Naziv = "Artikal 3",
+                            Sifra = "8600000000003",
+                            StanjeNaLageru = 100
+                        },
+                        new
+                        {
+                            Id = 4,
+                            KategorijaId = 5,
+                            Naziv = "Artikal 4",
+                            Sifra = "8600000000004",
+                            StanjeNaLageru = 100
+                        },
+                        new
+                        {
+                            Id = 5,
+                            KategorijaId = 1,
+                            Naziv = "Artikal 5",
+                            Sifra = "8600000000005",
+                            StanjeNaLageru = 100
+                        },
+                        new
+                        {
+                            Id = 6,
+                            KategorijaId = 2,
+                            Naziv = "Artikal 6",
+                            Sifra = "8600000000006",
+                            StanjeNaLageru = 100
+                        },
+                        new
+                        {
+                            Id = 7,
+                            KategorijaId = 3,
+                            Naziv = "Artikal 7",
+                            Sifra = "8600000000007",
+                            StanjeNaLageru = 100
+                        },
+                        new
+                        {
+                            Id = 8,
+                            KategorijaId = 4,
+                            Naziv = "Artikal 8",
+                            Sifra = "8600000000008",
+                            StanjeNaLageru = 100
+                        },
+                        new
+                        {
+                            Id = 9,
+                            KategorijaId = 5,
+                            Naziv = "Artikal 9",
+                            Sifra = "8600000000009",
+                            StanjeNaLageru = 100
+                        },
+                        new
+                        {
+                            Id = 10,
+                            KategorijaId = 1,
+                            Naziv = "Artikal 10",
+                            Sifra = "8600000000010",
+                            StanjeNaLageru = 100
+                        },
+                        new
+                        {
+                            Id = 11,
+                            KategorijaId = 2,
+                            Naziv = "Artikal 11",
+                            Sifra = "8600000000011",
+                            StanjeNaLageru = 100
+                        },
+                        new
+                        {
+                            Id = 12,
+                            KategorijaId = 3,
+                            Naziv = "Artikal 12",
+                            Sifra = "8600000000012",
+                            StanjeNaLageru = 100
+                        },
+                        new
+                        {
+                            Id = 13,
+                            KategorijaId = 4,
+                            Naziv = "Artikal 13",
+                            Sifra = "8600000000013",
+                            StanjeNaLageru = 100
+                        },
+                        new
+                        {
+                            Id = 14,
+                            KategorijaId = 5,
+                            Naziv = "Artikal 14",
+                            Sifra = "8600000000014",
+                            StanjeNaLageru = 100
+                        },
+                        new
+                        {
+                            Id = 15,
+                            KategorijaId = 1,
+                            Naziv = "Artikal 15",
+                            Sifra = "8600000000015",
+                            StanjeNaLageru = 100
+                        },
+                        new
+                        {
+                            Id = 16,
+                            KategorijaId = 2,
+                            Naziv = "Artikal 16",
+                            Sifra = "8600000000016",
+                            StanjeNaLageru = 100
+                        },
+                        new
+                        {
+                            Id = 17,
+                            KategorijaId = 3,
+                            Naziv = "Artikal 17",
+                            Sifra = "8600000000017",
+                            StanjeNaLageru = 100
+                        },
+                        new
+                        {
+                            Id = 18,
+                            KategorijaId = 4,
+                            Naziv = "Artikal 18",
+                            Sifra = "8600000000018",
+                            StanjeNaLageru = 100
+                        },
+                        new
+                        {
+                            Id = 19,
+                            KategorijaId = 5,
+                            Naziv = "Artikal 19",
+                            Sifra = "8600000000019",
+                            StanjeNaLageru = 100
+                        },
+                        new
+                        {
+                            Id = 20,
+                            KategorijaId = 1,
+                            Naziv = "Artikal 20",
+                            Sifra = "8600000000020",
+                            StanjeNaLageru = 100
+                        },
+                        new
+                        {
+                            Id = 21,
+                            KategorijaId = 2,
+                            Naziv = "Artikal 21",
+                            Sifra = "8600000000021",
+                            StanjeNaLageru = 100
+                        },
+                        new
+                        {
+                            Id = 22,
+                            KategorijaId = 3,
+                            Naziv = "Artikal 22",
+                            Sifra = "8600000000022",
+                            StanjeNaLageru = 100
+                        },
+                        new
+                        {
+                            Id = 23,
+                            KategorijaId = 4,
+                            Naziv = "Artikal 23",
+                            Sifra = "8600000000023",
+                            StanjeNaLageru = 100
+                        },
+                        new
+                        {
+                            Id = 24,
+                            KategorijaId = 5,
+                            Naziv = "Artikal 24",
+                            Sifra = "8600000000024",
+                            StanjeNaLageru = 100
+                        },
+                        new
+                        {
+                            Id = 25,
+                            KategorijaId = 1,
+                            Naziv = "Artikal 25",
+                            Sifra = "8600000000025",
+                            StanjeNaLageru = 100
+                        },
+                        new
+                        {
+                            Id = 26,
+                            KategorijaId = 2,
+                            Naziv = "Artikal 26",
+                            Sifra = "8600000000026",
+                            StanjeNaLageru = 100
+                        },
+                        new
+                        {
+                            Id = 27,
+                            KategorijaId = 3,
+                            Naziv = "Artikal 27",
+                            Sifra = "8600000000027",
+                            StanjeNaLageru = 100
+                        },
+                        new
+                        {
+                            Id = 28,
+                            KategorijaId = 4,
+                            Naziv = "Artikal 28",
+                            Sifra = "8600000000028",
+                            StanjeNaLageru = 100
+                        },
+                        new
+                        {
+                            Id = 29,
+                            KategorijaId = 5,
+                            Naziv = "Artikal 29",
+                            Sifra = "8600000000029",
+                            StanjeNaLageru = 100
+                        },
+                        new
+                        {
+                            Id = 30,
+                            KategorijaId = 1,
+                            Naziv = "Artikal 30",
+                            Sifra = "8600000000030",
+                            StanjeNaLageru = 100
+                        },
+                        new
+                        {
+                            Id = 31,
+                            KategorijaId = 2,
+                            Naziv = "Artikal 31",
+                            Sifra = "8600000000031",
+                            StanjeNaLageru = 100
+                        },
+                        new
+                        {
+                            Id = 32,
+                            KategorijaId = 3,
+                            Naziv = "Artikal 32",
+                            Sifra = "8600000000032",
+                            StanjeNaLageru = 100
+                        },
+                        new
+                        {
+                            Id = 33,
+                            KategorijaId = 4,
+                            Naziv = "Artikal 33",
+                            Sifra = "8600000000033",
+                            StanjeNaLageru = 100
+                        },
+                        new
+                        {
+                            Id = 34,
+                            KategorijaId = 5,
+                            Naziv = "Artikal 34",
+                            Sifra = "8600000000034",
+                            StanjeNaLageru = 100
+                        },
+                        new
+                        {
+                            Id = 35,
+                            KategorijaId = 1,
+                            Naziv = "Artikal 35",
+                            Sifra = "8600000000035",
+                            StanjeNaLageru = 100
+                        },
+                        new
+                        {
+                            Id = 36,
+                            KategorijaId = 2,
+                            Naziv = "Artikal 36",
+                            Sifra = "8600000000036",
+                            StanjeNaLageru = 100
+                        },
+                        new
+                        {
+                            Id = 37,
+                            KategorijaId = 3,
+                            Naziv = "Artikal 37",
+                            Sifra = "8600000000037",
+                            StanjeNaLageru = 100
+                        },
+                        new
+                        {
+                            Id = 38,
+                            KategorijaId = 4,
+                            Naziv = "Artikal 38",
+                            Sifra = "8600000000038",
+                            StanjeNaLageru = 100
+                        },
+                        new
+                        {
+                            Id = 39,
+                            KategorijaId = 5,
+                            Naziv = "Artikal 39",
+                            Sifra = "8600000000039",
+                            StanjeNaLageru = 100
+                        },
+                        new
+                        {
+                            Id = 40,
+                            KategorijaId = 1,
+                            Naziv = "Artikal 40",
+                            Sifra = "8600000000040",
+                            StanjeNaLageru = 100
+                        },
+                        new
+                        {
+                            Id = 41,
+                            KategorijaId = 2,
+                            Naziv = "Artikal 41",
+                            Sifra = "8600000000041",
+                            StanjeNaLageru = 100
+                        },
+                        new
+                        {
+                            Id = 42,
+                            KategorijaId = 3,
+                            Naziv = "Artikal 42",
+                            Sifra = "8600000000042",
+                            StanjeNaLageru = 100
+                        },
+                        new
+                        {
+                            Id = 43,
+                            KategorijaId = 4,
+                            Naziv = "Artikal 43",
+                            Sifra = "8600000000043",
+                            StanjeNaLageru = 100
+                        },
+                        new
+                        {
+                            Id = 44,
+                            KategorijaId = 5,
+                            Naziv = "Artikal 44",
+                            Sifra = "8600000000044",
+                            StanjeNaLageru = 100
+                        },
+                        new
+                        {
+                            Id = 45,
+                            KategorijaId = 1,
+                            Naziv = "Artikal 45",
+                            Sifra = "8600000000045",
+                            StanjeNaLageru = 100
+                        },
+                        new
+                        {
+                            Id = 46,
+                            KategorijaId = 2,
+                            Naziv = "Artikal 46",
+                            Sifra = "8600000000046",
+                            StanjeNaLageru = 100
+                        },
+                        new
+                        {
+                            Id = 47,
+                            KategorijaId = 3,
+                            Naziv = "Artikal 47",
+                            Sifra = "8600000000047",
+                            StanjeNaLageru = 100
+                        },
+                        new
+                        {
+                            Id = 48,
+                            KategorijaId = 4,
+                            Naziv = "Artikal 48",
+                            Sifra = "8600000000048",
+                            StanjeNaLageru = 100
+                        },
+                        new
+                        {
+                            Id = 49,
+                            KategorijaId = 5,
+                            Naziv = "Artikal 49",
+                            Sifra = "8600000000049",
+                            StanjeNaLageru = 100
+                        },
+                        new
+                        {
+                            Id = 50,
+                            KategorijaId = 1,
+                            Naziv = "Artikal 50",
+                            Sifra = "8600000000050",
+                            StanjeNaLageru = 100
+                        },
+                        new
+                        {
+                            Id = 51,
+                            KategorijaId = 2,
+                            Naziv = "Artikal 51",
+                            Sifra = "8600000000051",
+                            StanjeNaLageru = 100
+                        },
+                        new
+                        {
+                            Id = 52,
+                            KategorijaId = 3,
+                            Naziv = "Artikal 52",
+                            Sifra = "8600000000052",
+                            StanjeNaLageru = 100
+                        },
+                        new
+                        {
+                            Id = 53,
+                            KategorijaId = 4,
+                            Naziv = "Artikal 53",
+                            Sifra = "8600000000053",
+                            StanjeNaLageru = 100
+                        },
+                        new
+                        {
+                            Id = 54,
+                            KategorijaId = 5,
+                            Naziv = "Artikal 54",
+                            Sifra = "8600000000054",
+                            StanjeNaLageru = 100
+                        },
+                        new
+                        {
+                            Id = 55,
+                            KategorijaId = 1,
+                            Naziv = "Artikal 55",
+                            Sifra = "8600000000055",
+                            StanjeNaLageru = 100
+                        },
+                        new
+                        {
+                            Id = 56,
+                            KategorijaId = 2,
+                            Naziv = "Artikal 56",
+                            Sifra = "8600000000056",
+                            StanjeNaLageru = 100
+                        },
+                        new
+                        {
+                            Id = 57,
+                            KategorijaId = 3,
+                            Naziv = "Artikal 57",
+                            Sifra = "8600000000057",
+                            StanjeNaLageru = 100
+                        },
+                        new
+                        {
+                            Id = 58,
+                            KategorijaId = 4,
+                            Naziv = "Artikal 58",
+                            Sifra = "8600000000058",
+                            StanjeNaLageru = 100
+                        },
+                        new
+                        {
+                            Id = 59,
+                            KategorijaId = 5,
+                            Naziv = "Artikal 59",
+                            Sifra = "8600000000059",
+                            StanjeNaLageru = 100
+                        },
+                        new
+                        {
+                            Id = 60,
+                            KategorijaId = 1,
+                            Naziv = "Artikal 60",
+                            Sifra = "8600000000060",
+                            StanjeNaLageru = 100
+                        },
+                        new
+                        {
+                            Id = 61,
+                            KategorijaId = 2,
+                            Naziv = "Artikal 61",
+                            Sifra = "8600000000061",
+                            StanjeNaLageru = 100
+                        },
+                        new
+                        {
+                            Id = 62,
+                            KategorijaId = 3,
+                            Naziv = "Artikal 62",
+                            Sifra = "8600000000062",
+                            StanjeNaLageru = 100
+                        },
+                        new
+                        {
+                            Id = 63,
+                            KategorijaId = 4,
+                            Naziv = "Artikal 63",
+                            Sifra = "8600000000063",
+                            StanjeNaLageru = 100
+                        },
+                        new
+                        {
+                            Id = 64,
+                            KategorijaId = 5,
+                            Naziv = "Artikal 64",
+                            Sifra = "8600000000064",
+                            StanjeNaLageru = 100
+                        },
+                        new
+                        {
+                            Id = 65,
+                            KategorijaId = 1,
+                            Naziv = "Artikal 65",
+                            Sifra = "8600000000065",
+                            StanjeNaLageru = 100
+                        },
+                        new
+                        {
+                            Id = 66,
+                            KategorijaId = 2,
+                            Naziv = "Artikal 66",
+                            Sifra = "8600000000066",
+                            StanjeNaLageru = 100
+                        },
+                        new
+                        {
+                            Id = 67,
+                            KategorijaId = 3,
+                            Naziv = "Artikal 67",
+                            Sifra = "8600000000067",
+                            StanjeNaLageru = 100
+                        },
+                        new
+                        {
+                            Id = 68,
+                            KategorijaId = 4,
+                            Naziv = "Artikal 68",
+                            Sifra = "8600000000068",
+                            StanjeNaLageru = 100
+                        },
+                        new
+                        {
+                            Id = 69,
+                            KategorijaId = 5,
+                            Naziv = "Artikal 69",
+                            Sifra = "8600000000069",
+                            StanjeNaLageru = 100
+                        },
+                        new
+                        {
+                            Id = 70,
+                            KategorijaId = 1,
+                            Naziv = "Artikal 70",
+                            Sifra = "8600000000070",
+                            StanjeNaLageru = 100
+                        },
+                        new
+                        {
+                            Id = 71,
+                            KategorijaId = 2,
+                            Naziv = "Artikal 71",
+                            Sifra = "8600000000071",
+                            StanjeNaLageru = 100
+                        },
+                        new
+                        {
+                            Id = 72,
+                            KategorijaId = 3,
+                            Naziv = "Artikal 72",
+                            Sifra = "8600000000072",
+                            StanjeNaLageru = 100
+                        },
+                        new
+                        {
+                            Id = 73,
+                            KategorijaId = 4,
+                            Naziv = "Artikal 73",
+                            Sifra = "8600000000073",
+                            StanjeNaLageru = 100
+                        },
+                        new
+                        {
+                            Id = 74,
+                            KategorijaId = 5,
+                            Naziv = "Artikal 74",
+                            Sifra = "8600000000074",
+                            StanjeNaLageru = 100
+                        },
+                        new
+                        {
+                            Id = 75,
+                            KategorijaId = 1,
+                            Naziv = "Artikal 75",
+                            Sifra = "8600000000075",
+                            StanjeNaLageru = 100
+                        },
+                        new
+                        {
+                            Id = 76,
+                            KategorijaId = 2,
+                            Naziv = "Artikal 76",
+                            Sifra = "8600000000076",
+                            StanjeNaLageru = 100
+                        },
+                        new
+                        {
+                            Id = 77,
+                            KategorijaId = 3,
+                            Naziv = "Artikal 77",
+                            Sifra = "8600000000077",
+                            StanjeNaLageru = 100
+                        },
+                        new
+                        {
+                            Id = 78,
+                            KategorijaId = 4,
+                            Naziv = "Artikal 78",
+                            Sifra = "8600000000078",
+                            StanjeNaLageru = 100
+                        },
+                        new
+                        {
+                            Id = 79,
+                            KategorijaId = 5,
+                            Naziv = "Artikal 79",
+                            Sifra = "8600000000079",
+                            StanjeNaLageru = 100
+                        },
+                        new
+                        {
+                            Id = 80,
+                            KategorijaId = 1,
+                            Naziv = "Artikal 80",
+                            Sifra = "8600000000080",
+                            StanjeNaLageru = 100
+                        },
+                        new
+                        {
+                            Id = 81,
+                            KategorijaId = 2,
+                            Naziv = "Artikal 81",
+                            Sifra = "8600000000081",
+                            StanjeNaLageru = 100
+                        },
+                        new
+                        {
+                            Id = 82,
+                            KategorijaId = 3,
+                            Naziv = "Artikal 82",
+                            Sifra = "8600000000082",
+                            StanjeNaLageru = 100
+                        },
+                        new
+                        {
+                            Id = 83,
+                            KategorijaId = 4,
+                            Naziv = "Artikal 83",
+                            Sifra = "8600000000083",
+                            StanjeNaLageru = 100
+                        },
+                        new
+                        {
+                            Id = 84,
+                            KategorijaId = 5,
+                            Naziv = "Artikal 84",
+                            Sifra = "8600000000084",
+                            StanjeNaLageru = 100
+                        },
+                        new
+                        {
+                            Id = 85,
+                            KategorijaId = 1,
+                            Naziv = "Artikal 85",
+                            Sifra = "8600000000085",
+                            StanjeNaLageru = 100
+                        },
+                        new
+                        {
+                            Id = 86,
+                            KategorijaId = 2,
+                            Naziv = "Artikal 86",
+                            Sifra = "8600000000086",
+                            StanjeNaLageru = 100
+                        },
+                        new
+                        {
+                            Id = 87,
+                            KategorijaId = 3,
+                            Naziv = "Artikal 87",
+                            Sifra = "8600000000087",
+                            StanjeNaLageru = 100
+                        },
+                        new
+                        {
+                            Id = 88,
+                            KategorijaId = 4,
+                            Naziv = "Artikal 88",
+                            Sifra = "8600000000088",
+                            StanjeNaLageru = 100
+                        },
+                        new
+                        {
+                            Id = 89,
+                            KategorijaId = 5,
+                            Naziv = "Artikal 89",
+                            Sifra = "8600000000089",
+                            StanjeNaLageru = 100
+                        },
+                        new
+                        {
+                            Id = 90,
+                            KategorijaId = 1,
+                            Naziv = "Artikal 90",
+                            Sifra = "8600000000090",
+                            StanjeNaLageru = 100
+                        },
+                        new
+                        {
+                            Id = 91,
+                            KategorijaId = 2,
+                            Naziv = "Artikal 91",
+                            Sifra = "8600000000091",
+                            StanjeNaLageru = 100
+                        },
+                        new
+                        {
+                            Id = 92,
+                            KategorijaId = 3,
+                            Naziv = "Artikal 92",
+                            Sifra = "8600000000092",
+                            StanjeNaLageru = 100
+                        },
+                        new
+                        {
+                            Id = 93,
+                            KategorijaId = 4,
+                            Naziv = "Artikal 93",
+                            Sifra = "8600000000093",
+                            StanjeNaLageru = 100
+                        },
+                        new
+                        {
+                            Id = 94,
+                            KategorijaId = 5,
+                            Naziv = "Artikal 94",
+                            Sifra = "8600000000094",
+                            StanjeNaLageru = 100
+                        },
+                        new
+                        {
+                            Id = 95,
+                            KategorijaId = 1,
+                            Naziv = "Artikal 95",
+                            Sifra = "8600000000095",
+                            StanjeNaLageru = 100
+                        },
+                        new
+                        {
+                            Id = 96,
+                            KategorijaId = 2,
+                            Naziv = "Artikal 96",
+                            Sifra = "8600000000096",
+                            StanjeNaLageru = 100
+                        },
+                        new
+                        {
+                            Id = 97,
+                            KategorijaId = 3,
+                            Naziv = "Artikal 97",
+                            Sifra = "8600000000097",
+                            StanjeNaLageru = 100
+                        },
+                        new
+                        {
+                            Id = 98,
+                            KategorijaId = 4,
+                            Naziv = "Artikal 98",
+                            Sifra = "8600000000098",
+                            StanjeNaLageru = 100
+                        },
+                        new
+                        {
+                            Id = 99,
+                            KategorijaId = 5,
+                            Naziv = "Artikal 99",
+                            Sifra = "8600000000099",
+                            StanjeNaLageru = 100
+                        },
+                        new
+                        {
+                            Id = 100,
+                            KategorijaId = 1,
+                            Naziv = "Artikal 100",
+                            Sifra = "8600000000100",
+                            StanjeNaLageru = 100
+                        },
+                        new
+                        {
+                            Id = 101,
+                            KategorijaId = 2,
+                            Naziv = "Artikal 101",
+                            Sifra = "8600000000101",
+                            StanjeNaLageru = 100
+                        },
+                        new
+                        {
+                            Id = 102,
+                            KategorijaId = 3,
+                            Naziv = "Artikal 102",
+                            Sifra = "8600000000102",
+                            StanjeNaLageru = 100
+                        },
+                        new
+                        {
+                            Id = 103,
+                            KategorijaId = 4,
+                            Naziv = "Artikal 103",
+                            Sifra = "8600000000103",
+                            StanjeNaLageru = 100
+                        },
+                        new
+                        {
+                            Id = 104,
+                            KategorijaId = 5,
+                            Naziv = "Artikal 104",
+                            Sifra = "8600000000104",
+                            StanjeNaLageru = 100
+                        },
+                        new
+                        {
+                            Id = 105,
+                            KategorijaId = 1,
+                            Naziv = "Artikal 105",
+                            Sifra = "8600000000105",
+                            StanjeNaLageru = 100
+                        },
+                        new
+                        {
+                            Id = 106,
+                            KategorijaId = 2,
+                            Naziv = "Artikal 106",
+                            Sifra = "8600000000106",
+                            StanjeNaLageru = 100
+                        },
+                        new
+                        {
+                            Id = 107,
+                            KategorijaId = 3,
+                            Naziv = "Artikal 107",
+                            Sifra = "8600000000107",
+                            StanjeNaLageru = 100
+                        },
+                        new
+                        {
+                            Id = 108,
+                            KategorijaId = 4,
+                            Naziv = "Artikal 108",
+                            Sifra = "8600000000108",
+                            StanjeNaLageru = 100
+                        },
+                        new
+                        {
+                            Id = 109,
+                            KategorijaId = 5,
+                            Naziv = "Artikal 109",
+                            Sifra = "8600000000109",
+                            StanjeNaLageru = 100
+                        },
+                        new
+                        {
+                            Id = 110,
+                            KategorijaId = 1,
+                            Naziv = "Artikal 110",
+                            Sifra = "8600000000110",
+                            StanjeNaLageru = 100
+                        },
+                        new
+                        {
+                            Id = 111,
+                            KategorijaId = 2,
+                            Naziv = "Artikal 111",
+                            Sifra = "8600000000111",
+                            StanjeNaLageru = 100
+                        },
+                        new
+                        {
+                            Id = 112,
+                            KategorijaId = 3,
+                            Naziv = "Artikal 112",
+                            Sifra = "8600000000112",
+                            StanjeNaLageru = 100
+                        },
+                        new
+                        {
+                            Id = 113,
+                            KategorijaId = 4,
+                            Naziv = "Artikal 113",
+                            Sifra = "8600000000113",
+                            StanjeNaLageru = 100
+                        },
+                        new
+                        {
+                            Id = 114,
+                            KategorijaId = 5,
+                            Naziv = "Artikal 114",
+                            Sifra = "8600000000114",
+                            StanjeNaLageru = 100
+                        },
+                        new
+                        {
+                            Id = 115,
+                            KategorijaId = 1,
+                            Naziv = "Artikal 115",
+                            Sifra = "8600000000115",
+                            StanjeNaLageru = 100
+                        },
+                        new
+                        {
+                            Id = 116,
+                            KategorijaId = 2,
+                            Naziv = "Artikal 116",
+                            Sifra = "8600000000116",
+                            StanjeNaLageru = 100
+                        },
+                        new
+                        {
+                            Id = 117,
+                            KategorijaId = 3,
+                            Naziv = "Artikal 117",
+                            Sifra = "8600000000117",
+                            StanjeNaLageru = 100
+                        },
+                        new
+                        {
+                            Id = 118,
+                            KategorijaId = 4,
+                            Naziv = "Artikal 118",
+                            Sifra = "8600000000118",
+                            StanjeNaLageru = 100
+                        },
+                        new
+                        {
+                            Id = 119,
+                            KategorijaId = 5,
+                            Naziv = "Artikal 119",
+                            Sifra = "8600000000119",
+                            StanjeNaLageru = 100
+                        },
+                        new
+                        {
+                            Id = 120,
+                            KategorijaId = 1,
+                            Naziv = "Artikal 120",
+                            Sifra = "8600000000120",
+                            StanjeNaLageru = 100
+                        },
+                        new
+                        {
+                            Id = 121,
+                            KategorijaId = 2,
+                            Naziv = "Artikal 121",
+                            Sifra = "8600000000121",
+                            StanjeNaLageru = 100
+                        },
+                        new
+                        {
+                            Id = 122,
+                            KategorijaId = 3,
+                            Naziv = "Artikal 122",
+                            Sifra = "8600000000122",
+                            StanjeNaLageru = 100
+                        },
+                        new
+                        {
+                            Id = 123,
+                            KategorijaId = 4,
+                            Naziv = "Artikal 123",
+                            Sifra = "8600000000123",
+                            StanjeNaLageru = 100
+                        },
+                        new
+                        {
+                            Id = 124,
+                            KategorijaId = 5,
+                            Naziv = "Artikal 124",
+                            Sifra = "8600000000124",
+                            StanjeNaLageru = 100
+                        },
+                        new
+                        {
+                            Id = 125,
+                            KategorijaId = 1,
+                            Naziv = "Artikal 125",
+                            Sifra = "8600000000125",
+                            StanjeNaLageru = 100
+                        },
+                        new
+                        {
+                            Id = 126,
+                            KategorijaId = 2,
+                            Naziv = "Artikal 126",
+                            Sifra = "8600000000126",
+                            StanjeNaLageru = 100
+                        },
+                        new
+                        {
+                            Id = 127,
+                            KategorijaId = 3,
+                            Naziv = "Artikal 127",
+                            Sifra = "8600000000127",
+                            StanjeNaLageru = 100
+                        },
+                        new
+                        {
+                            Id = 128,
+                            KategorijaId = 4,
+                            Naziv = "Artikal 128",
+                            Sifra = "8600000000128",
+                            StanjeNaLageru = 100
+                        },
+                        new
+                        {
+                            Id = 129,
+                            KategorijaId = 5,
+                            Naziv = "Artikal 129",
+                            Sifra = "8600000000129",
+                            StanjeNaLageru = 100
+                        },
+                        new
+                        {
+                            Id = 130,
+                            KategorijaId = 1,
+                            Naziv = "Artikal 130",
+                            Sifra = "8600000000130",
+                            StanjeNaLageru = 100
+                        },
+                        new
+                        {
+                            Id = 131,
+                            KategorijaId = 2,
+                            Naziv = "Artikal 131",
+                            Sifra = "8600000000131",
+                            StanjeNaLageru = 100
+                        },
+                        new
+                        {
+                            Id = 132,
+                            KategorijaId = 3,
+                            Naziv = "Artikal 132",
+                            Sifra = "8600000000132",
+                            StanjeNaLageru = 100
+                        },
+                        new
+                        {
+                            Id = 133,
+                            KategorijaId = 4,
+                            Naziv = "Artikal 133",
+                            Sifra = "8600000000133",
+                            StanjeNaLageru = 100
+                        },
+                        new
+                        {
+                            Id = 134,
+                            KategorijaId = 5,
+                            Naziv = "Artikal 134",
+                            Sifra = "8600000000134",
+                            StanjeNaLageru = 100
+                        },
+                        new
+                        {
+                            Id = 135,
+                            KategorijaId = 1,
+                            Naziv = "Artikal 135",
+                            Sifra = "8600000000135",
+                            StanjeNaLageru = 100
+                        },
+                        new
+                        {
+                            Id = 136,
+                            KategorijaId = 2,
+                            Naziv = "Artikal 136",
+                            Sifra = "8600000000136",
+                            StanjeNaLageru = 100
+                        },
+                        new
+                        {
+                            Id = 137,
+                            KategorijaId = 3,
+                            Naziv = "Artikal 137",
+                            Sifra = "8600000000137",
+                            StanjeNaLageru = 100
+                        },
+                        new
+                        {
+                            Id = 138,
+                            KategorijaId = 4,
+                            Naziv = "Artikal 138",
+                            Sifra = "8600000000138",
+                            StanjeNaLageru = 100
+                        },
+                        new
+                        {
+                            Id = 139,
+                            KategorijaId = 5,
+                            Naziv = "Artikal 139",
+                            Sifra = "8600000000139",
+                            StanjeNaLageru = 100
+                        },
+                        new
+                        {
+                            Id = 140,
+                            KategorijaId = 1,
+                            Naziv = "Artikal 140",
+                            Sifra = "8600000000140",
+                            StanjeNaLageru = 100
+                        },
+                        new
+                        {
+                            Id = 141,
+                            KategorijaId = 2,
+                            Naziv = "Artikal 141",
+                            Sifra = "8600000000141",
+                            StanjeNaLageru = 100
+                        },
+                        new
+                        {
+                            Id = 142,
+                            KategorijaId = 3,
+                            Naziv = "Artikal 142",
+                            Sifra = "8600000000142",
+                            StanjeNaLageru = 100
+                        },
+                        new
+                        {
+                            Id = 143,
+                            KategorijaId = 4,
+                            Naziv = "Artikal 143",
+                            Sifra = "8600000000143",
+                            StanjeNaLageru = 100
+                        },
+                        new
+                        {
+                            Id = 144,
+                            KategorijaId = 5,
+                            Naziv = "Artikal 144",
+                            Sifra = "8600000000144",
+                            StanjeNaLageru = 100
+                        },
+                        new
+                        {
+                            Id = 145,
+                            KategorijaId = 1,
+                            Naziv = "Artikal 145",
+                            Sifra = "8600000000145",
+                            StanjeNaLageru = 100
+                        },
+                        new
+                        {
+                            Id = 146,
+                            KategorijaId = 2,
+                            Naziv = "Artikal 146",
+                            Sifra = "8600000000146",
+                            StanjeNaLageru = 100
+                        },
+                        new
+                        {
+                            Id = 147,
+                            KategorijaId = 3,
+                            Naziv = "Artikal 147",
+                            Sifra = "8600000000147",
+                            StanjeNaLageru = 100
+                        },
+                        new
+                        {
+                            Id = 148,
+                            KategorijaId = 4,
+                            Naziv = "Artikal 148",
+                            Sifra = "8600000000148",
+                            StanjeNaLageru = 100
+                        },
+                        new
+                        {
+                            Id = 149,
+                            KategorijaId = 5,
+                            Naziv = "Artikal 149",
+                            Sifra = "8600000000149",
+                            StanjeNaLageru = 100
+                        },
+                        new
+                        {
+                            Id = 150,
+                            KategorijaId = 1,
+                            Naziv = "Artikal 150",
+                            Sifra = "8600000000150",
+                            StanjeNaLageru = 100
+                        },
+                        new
+                        {
+                            Id = 151,
+                            KategorijaId = 2,
+                            Naziv = "Artikal 151",
+                            Sifra = "8600000000151",
+                            StanjeNaLageru = 100
+                        },
+                        new
+                        {
+                            Id = 152,
+                            KategorijaId = 3,
+                            Naziv = "Artikal 152",
+                            Sifra = "8600000000152",
+                            StanjeNaLageru = 100
+                        },
+                        new
+                        {
+                            Id = 153,
+                            KategorijaId = 4,
+                            Naziv = "Artikal 153",
+                            Sifra = "8600000000153",
+                            StanjeNaLageru = 100
+                        },
+                        new
+                        {
+                            Id = 154,
+                            KategorijaId = 5,
+                            Naziv = "Artikal 154",
+                            Sifra = "8600000000154",
+                            StanjeNaLageru = 100
+                        },
+                        new
+                        {
+                            Id = 155,
+                            KategorijaId = 1,
+                            Naziv = "Artikal 155",
+                            Sifra = "8600000000155",
+                            StanjeNaLageru = 100
+                        },
+                        new
+                        {
+                            Id = 156,
+                            KategorijaId = 2,
+                            Naziv = "Artikal 156",
+                            Sifra = "8600000000156",
+                            StanjeNaLageru = 100
+                        },
+                        new
+                        {
+                            Id = 157,
+                            KategorijaId = 3,
+                            Naziv = "Artikal 157",
+                            Sifra = "8600000000157",
+                            StanjeNaLageru = 100
+                        },
+                        new
+                        {
+                            Id = 158,
+                            KategorijaId = 4,
+                            Naziv = "Artikal 158",
+                            Sifra = "8600000000158",
+                            StanjeNaLageru = 100
+                        },
+                        new
+                        {
+                            Id = 159,
+                            KategorijaId = 5,
+                            Naziv = "Artikal 159",
+                            Sifra = "8600000000159",
+                            StanjeNaLageru = 100
+                        },
+                        new
+                        {
+                            Id = 160,
+                            KategorijaId = 1,
+                            Naziv = "Artikal 160",
+                            Sifra = "8600000000160",
+                            StanjeNaLageru = 100
+                        },
+                        new
+                        {
+                            Id = 161,
+                            KategorijaId = 2,
+                            Naziv = "Artikal 161",
+                            Sifra = "8600000000161",
+                            StanjeNaLageru = 100
+                        },
+                        new
+                        {
+                            Id = 162,
+                            KategorijaId = 3,
+                            Naziv = "Artikal 162",
+                            Sifra = "8600000000162",
+                            StanjeNaLageru = 100
+                        },
+                        new
+                        {
+                            Id = 163,
+                            KategorijaId = 4,
+                            Naziv = "Artikal 163",
+                            Sifra = "8600000000163",
+                            StanjeNaLageru = 100
+                        },
+                        new
+                        {
+                            Id = 164,
+                            KategorijaId = 5,
+                            Naziv = "Artikal 164",
+                            Sifra = "8600000000164",
+                            StanjeNaLageru = 100
+                        },
+                        new
+                        {
+                            Id = 165,
+                            KategorijaId = 1,
+                            Naziv = "Artikal 165",
+                            Sifra = "8600000000165",
+                            StanjeNaLageru = 100
+                        },
+                        new
+                        {
+                            Id = 166,
+                            KategorijaId = 2,
+                            Naziv = "Artikal 166",
+                            Sifra = "8600000000166",
+                            StanjeNaLageru = 100
+                        },
+                        new
+                        {
+                            Id = 167,
+                            KategorijaId = 3,
+                            Naziv = "Artikal 167",
+                            Sifra = "8600000000167",
+                            StanjeNaLageru = 100
+                        },
+                        new
+                        {
+                            Id = 168,
+                            KategorijaId = 4,
+                            Naziv = "Artikal 168",
+                            Sifra = "8600000000168",
+                            StanjeNaLageru = 100
+                        },
+                        new
+                        {
+                            Id = 169,
+                            KategorijaId = 5,
+                            Naziv = "Artikal 169",
+                            Sifra = "8600000000169",
+                            StanjeNaLageru = 100
+                        },
+                        new
+                        {
+                            Id = 170,
+                            KategorijaId = 1,
+                            Naziv = "Artikal 170",
+                            Sifra = "8600000000170",
+                            StanjeNaLageru = 100
+                        },
+                        new
+                        {
+                            Id = 171,
+                            KategorijaId = 2,
+                            Naziv = "Artikal 171",
+                            Sifra = "8600000000171",
+                            StanjeNaLageru = 100
+                        },
+                        new
+                        {
+                            Id = 172,
+                            KategorijaId = 3,
+                            Naziv = "Artikal 172",
+                            Sifra = "8600000000172",
+                            StanjeNaLageru = 100
+                        },
+                        new
+                        {
+                            Id = 173,
+                            KategorijaId = 4,
+                            Naziv = "Artikal 173",
+                            Sifra = "8600000000173",
+                            StanjeNaLageru = 100
+                        },
+                        new
+                        {
+                            Id = 174,
+                            KategorijaId = 5,
+                            Naziv = "Artikal 174",
+                            Sifra = "8600000000174",
+                            StanjeNaLageru = 100
+                        },
+                        new
+                        {
+                            Id = 175,
+                            KategorijaId = 1,
+                            Naziv = "Artikal 175",
+                            Sifra = "8600000000175",
+                            StanjeNaLageru = 100
+                        },
+                        new
+                        {
+                            Id = 176,
+                            KategorijaId = 2,
+                            Naziv = "Artikal 176",
+                            Sifra = "8600000000176",
+                            StanjeNaLageru = 100
+                        },
+                        new
+                        {
+                            Id = 177,
+                            KategorijaId = 3,
+                            Naziv = "Artikal 177",
+                            Sifra = "8600000000177",
+                            StanjeNaLageru = 100
+                        },
+                        new
+                        {
+                            Id = 178,
+                            KategorijaId = 4,
+                            Naziv = "Artikal 178",
+                            Sifra = "8600000000178",
+                            StanjeNaLageru = 100
+                        },
+                        new
+                        {
+                            Id = 179,
+                            KategorijaId = 5,
+                            Naziv = "Artikal 179",
+                            Sifra = "8600000000179",
+                            StanjeNaLageru = 100
+                        },
+                        new
+                        {
+                            Id = 180,
+                            KategorijaId = 1,
+                            Naziv = "Artikal 180",
+                            Sifra = "8600000000180",
+                            StanjeNaLageru = 100
+                        },
+                        new
+                        {
+                            Id = 181,
+                            KategorijaId = 2,
+                            Naziv = "Artikal 181",
+                            Sifra = "8600000000181",
+                            StanjeNaLageru = 100
+                        },
+                        new
+                        {
+                            Id = 182,
+                            KategorijaId = 3,
+                            Naziv = "Artikal 182",
+                            Sifra = "8600000000182",
+                            StanjeNaLageru = 100
+                        },
+                        new
+                        {
+                            Id = 183,
+                            KategorijaId = 4,
+                            Naziv = "Artikal 183",
+                            Sifra = "8600000000183",
+                            StanjeNaLageru = 100
+                        },
+                        new
+                        {
+                            Id = 184,
+                            KategorijaId = 5,
+                            Naziv = "Artikal 184",
+                            Sifra = "8600000000184",
+                            StanjeNaLageru = 100
+                        },
+                        new
+                        {
+                            Id = 185,
+                            KategorijaId = 1,
+                            Naziv = "Artikal 185",
+                            Sifra = "8600000000185",
+                            StanjeNaLageru = 100
+                        },
+                        new
+                        {
+                            Id = 186,
+                            KategorijaId = 2,
+                            Naziv = "Artikal 186",
+                            Sifra = "8600000000186",
+                            StanjeNaLageru = 100
+                        },
+                        new
+                        {
+                            Id = 187,
+                            KategorijaId = 3,
+                            Naziv = "Artikal 187",
+                            Sifra = "8600000000187",
+                            StanjeNaLageru = 100
+                        },
+                        new
+                        {
+                            Id = 188,
+                            KategorijaId = 4,
+                            Naziv = "Artikal 188",
+                            Sifra = "8600000000188",
+                            StanjeNaLageru = 100
+                        },
+                        new
+                        {
+                            Id = 189,
+                            KategorijaId = 5,
+                            Naziv = "Artikal 189",
+                            Sifra = "8600000000189",
+                            StanjeNaLageru = 100
+                        },
+                        new
+                        {
+                            Id = 190,
+                            KategorijaId = 1,
+                            Naziv = "Artikal 190",
+                            Sifra = "8600000000190",
+                            StanjeNaLageru = 100
+                        },
+                        new
+                        {
+                            Id = 191,
+                            KategorijaId = 2,
+                            Naziv = "Artikal 191",
+                            Sifra = "8600000000191",
+                            StanjeNaLageru = 100
+                        },
+                        new
+                        {
+                            Id = 192,
+                            KategorijaId = 3,
+                            Naziv = "Artikal 192",
+                            Sifra = "8600000000192",
+                            StanjeNaLageru = 100
+                        },
+                        new
+                        {
+                            Id = 193,
+                            KategorijaId = 4,
+                            Naziv = "Artikal 193",
+                            Sifra = "8600000000193",
+                            StanjeNaLageru = 100
+                        },
+                        new
+                        {
+                            Id = 194,
+                            KategorijaId = 5,
+                            Naziv = "Artikal 194",
+                            Sifra = "8600000000194",
+                            StanjeNaLageru = 100
+                        },
+                        new
+                        {
+                            Id = 195,
+                            KategorijaId = 1,
+                            Naziv = "Artikal 195",
+                            Sifra = "8600000000195",
+                            StanjeNaLageru = 100
+                        },
+                        new
+                        {
+                            Id = 196,
+                            KategorijaId = 2,
+                            Naziv = "Artikal 196",
+                            Sifra = "8600000000196",
+                            StanjeNaLageru = 100
+                        },
+                        new
+                        {
+                            Id = 197,
+                            KategorijaId = 3,
+                            Naziv = "Artikal 197",
+                            Sifra = "8600000000197",
+                            StanjeNaLageru = 100
+                        },
+                        new
+                        {
+                            Id = 198,
+                            KategorijaId = 4,
+                            Naziv = "Artikal 198",
+                            Sifra = "8600000000198",
+                            StanjeNaLageru = 100
+                        },
+                        new
+                        {
+                            Id = 199,
+                            KategorijaId = 5,
+                            Naziv = "Artikal 199",
+                            Sifra = "8600000000199",
+                            StanjeNaLageru = 100
+                        },
+                        new
+                        {
+                            Id = 200,
+                            KategorijaId = 1,
+                            Naziv = "Artikal 200",
+                            Sifra = "8600000000200",
+                            StanjeNaLageru = 100
+                        },
+                        new
+                        {
+                            Id = 201,
+                            KategorijaId = 2,
+                            Naziv = "Artikal 201",
+                            Sifra = "8600000000201",
+                            StanjeNaLageru = 100
+                        },
+                        new
+                        {
+                            Id = 202,
+                            KategorijaId = 3,
+                            Naziv = "Artikal 202",
+                            Sifra = "8600000000202",
+                            StanjeNaLageru = 100
+                        },
+                        new
+                        {
+                            Id = 203,
+                            KategorijaId = 4,
+                            Naziv = "Artikal 203",
+                            Sifra = "8600000000203",
+                            StanjeNaLageru = 100
+                        },
+                        new
+                        {
+                            Id = 204,
+                            KategorijaId = 5,
+                            Naziv = "Artikal 204",
+                            Sifra = "8600000000204",
+                            StanjeNaLageru = 100
+                        },
+                        new
+                        {
+                            Id = 205,
+                            KategorijaId = 1,
+                            Naziv = "Artikal 205",
+                            Sifra = "8600000000205",
+                            StanjeNaLageru = 100
+                        },
+                        new
+                        {
+                            Id = 206,
+                            KategorijaId = 2,
+                            Naziv = "Artikal 206",
+                            Sifra = "8600000000206",
+                            StanjeNaLageru = 100
+                        },
+                        new
+                        {
+                            Id = 207,
+                            KategorijaId = 3,
+                            Naziv = "Artikal 207",
+                            Sifra = "8600000000207",
+                            StanjeNaLageru = 100
+                        },
+                        new
+                        {
+                            Id = 208,
+                            KategorijaId = 4,
+                            Naziv = "Artikal 208",
+                            Sifra = "8600000000208",
+                            StanjeNaLageru = 100
+                        },
+                        new
+                        {
+                            Id = 209,
+                            KategorijaId = 5,
+                            Naziv = "Artikal 209",
+                            Sifra = "8600000000209",
+                            StanjeNaLageru = 100
+                        },
+                        new
+                        {
+                            Id = 210,
+                            KategorijaId = 1,
+                            Naziv = "Artikal 210",
+                            Sifra = "8600000000210",
+                            StanjeNaLageru = 100
+                        },
+                        new
+                        {
+                            Id = 211,
+                            KategorijaId = 2,
+                            Naziv = "Artikal 211",
+                            Sifra = "8600000000211",
+                            StanjeNaLageru = 100
+                        },
+                        new
+                        {
+                            Id = 212,
+                            KategorijaId = 3,
+                            Naziv = "Artikal 212",
+                            Sifra = "8600000000212",
+                            StanjeNaLageru = 100
+                        },
+                        new
+                        {
+                            Id = 213,
+                            KategorijaId = 4,
+                            Naziv = "Artikal 213",
+                            Sifra = "8600000000213",
+                            StanjeNaLageru = 100
+                        },
+                        new
+                        {
+                            Id = 214,
+                            KategorijaId = 5,
+                            Naziv = "Artikal 214",
+                            Sifra = "8600000000214",
+                            StanjeNaLageru = 100
+                        },
+                        new
+                        {
+                            Id = 215,
+                            KategorijaId = 1,
+                            Naziv = "Artikal 215",
+                            Sifra = "8600000000215",
+                            StanjeNaLageru = 100
+                        },
+                        new
+                        {
+                            Id = 216,
+                            KategorijaId = 2,
+                            Naziv = "Artikal 216",
+                            Sifra = "8600000000216",
+                            StanjeNaLageru = 100
+                        },
+                        new
+                        {
+                            Id = 217,
+                            KategorijaId = 3,
+                            Naziv = "Artikal 217",
+                            Sifra = "8600000000217",
+                            StanjeNaLageru = 100
+                        },
+                        new
+                        {
+                            Id = 218,
+                            KategorijaId = 4,
+                            Naziv = "Artikal 218",
+                            Sifra = "8600000000218",
+                            StanjeNaLageru = 100
+                        },
+                        new
+                        {
+                            Id = 219,
+                            KategorijaId = 5,
+                            Naziv = "Artikal 219",
+                            Sifra = "8600000000219",
+                            StanjeNaLageru = 100
+                        },
+                        new
+                        {
+                            Id = 220,
+                            KategorijaId = 1,
+                            Naziv = "Artikal 220",
+                            Sifra = "8600000000220",
+                            StanjeNaLageru = 100
+                        },
+                        new
+                        {
+                            Id = 221,
+                            KategorijaId = 2,
+                            Naziv = "Artikal 221",
+                            Sifra = "8600000000221",
+                            StanjeNaLageru = 100
+                        },
+                        new
+                        {
+                            Id = 222,
+                            KategorijaId = 3,
+                            Naziv = "Artikal 222",
+                            Sifra = "8600000000222",
+                            StanjeNaLageru = 100
+                        },
+                        new
+                        {
+                            Id = 223,
+                            KategorijaId = 4,
+                            Naziv = "Artikal 223",
+                            Sifra = "8600000000223",
+                            StanjeNaLageru = 100
+                        },
+                        new
+                        {
+                            Id = 224,
+                            KategorijaId = 5,
+                            Naziv = "Artikal 224",
+                            Sifra = "8600000000224",
+                            StanjeNaLageru = 100
+                        },
+                        new
+                        {
+                            Id = 225,
+                            KategorijaId = 1,
+                            Naziv = "Artikal 225",
+                            Sifra = "8600000000225",
+                            StanjeNaLageru = 100
+                        },
+                        new
+                        {
+                            Id = 226,
+                            KategorijaId = 2,
+                            Naziv = "Artikal 226",
+                            Sifra = "8600000000226",
+                            StanjeNaLageru = 100
+                        },
+                        new
+                        {
+                            Id = 227,
+                            KategorijaId = 3,
+                            Naziv = "Artikal 227",
+                            Sifra = "8600000000227",
+                            StanjeNaLageru = 100
+                        },
+                        new
+                        {
+                            Id = 228,
+                            KategorijaId = 4,
+                            Naziv = "Artikal 228",
+                            Sifra = "8600000000228",
+                            StanjeNaLageru = 100
+                        },
+                        new
+                        {
+                            Id = 229,
+                            KategorijaId = 5,
+                            Naziv = "Artikal 229",
+                            Sifra = "8600000000229",
+                            StanjeNaLageru = 100
+                        },
+                        new
+                        {
+                            Id = 230,
+                            KategorijaId = 1,
+                            Naziv = "Artikal 230",
+                            Sifra = "8600000000230",
+                            StanjeNaLageru = 100
+                        },
+                        new
+                        {
+                            Id = 231,
+                            KategorijaId = 2,
+                            Naziv = "Artikal 231",
+                            Sifra = "8600000000231",
+                            StanjeNaLageru = 100
+                        },
+                        new
+                        {
+                            Id = 232,
+                            KategorijaId = 3,
+                            Naziv = "Artikal 232",
+                            Sifra = "8600000000232",
+                            StanjeNaLageru = 100
+                        },
+                        new
+                        {
+                            Id = 233,
+                            KategorijaId = 4,
+                            Naziv = "Artikal 233",
+                            Sifra = "8600000000233",
+                            StanjeNaLageru = 100
+                        },
+                        new
+                        {
+                            Id = 234,
+                            KategorijaId = 5,
+                            Naziv = "Artikal 234",
+                            Sifra = "8600000000234",
+                            StanjeNaLageru = 100
+                        },
+                        new
+                        {
+                            Id = 235,
+                            KategorijaId = 1,
+                            Naziv = "Artikal 235",
+                            Sifra = "8600000000235",
+                            StanjeNaLageru = 100
+                        },
+                        new
+                        {
+                            Id = 236,
+                            KategorijaId = 2,
+                            Naziv = "Artikal 236",
+                            Sifra = "8600000000236",
+                            StanjeNaLageru = 100
+                        },
+                        new
+                        {
+                            Id = 237,
+                            KategorijaId = 3,
+                            Naziv = "Artikal 237",
+                            Sifra = "8600000000237",
+                            StanjeNaLageru = 100
+                        },
+                        new
+                        {
+                            Id = 238,
+                            KategorijaId = 4,
+                            Naziv = "Artikal 238",
+                            Sifra = "8600000000238",
+                            StanjeNaLageru = 100
+                        },
+                        new
+                        {
+                            Id = 239,
+                            KategorijaId = 5,
+                            Naziv = "Artikal 239",
+                            Sifra = "8600000000239",
+                            StanjeNaLageru = 100
+                        },
+                        new
+                        {
+                            Id = 240,
+                            KategorijaId = 1,
+                            Naziv = "Artikal 240",
+                            Sifra = "8600000000240",
+                            StanjeNaLageru = 100
+                        },
+                        new
+                        {
+                            Id = 241,
+                            KategorijaId = 2,
+                            Naziv = "Artikal 241",
+                            Sifra = "8600000000241",
+                            StanjeNaLageru = 100
+                        },
+                        new
+                        {
+                            Id = 242,
+                            KategorijaId = 3,
+                            Naziv = "Artikal 242",
+                            Sifra = "8600000000242",
+                            StanjeNaLageru = 100
+                        },
+                        new
+                        {
+                            Id = 243,
+                            KategorijaId = 4,
+                            Naziv = "Artikal 243",
+                            Sifra = "8600000000243",
+                            StanjeNaLageru = 100
+                        },
+                        new
+                        {
+                            Id = 244,
+                            KategorijaId = 5,
+                            Naziv = "Artikal 244",
+                            Sifra = "8600000000244",
+                            StanjeNaLageru = 100
+                        },
+                        new
+                        {
+                            Id = 245,
+                            KategorijaId = 1,
+                            Naziv = "Artikal 245",
+                            Sifra = "8600000000245",
+                            StanjeNaLageru = 100
+                        },
+                        new
+                        {
+                            Id = 246,
+                            KategorijaId = 2,
+                            Naziv = "Artikal 246",
+                            Sifra = "8600000000246",
+                            StanjeNaLageru = 100
+                        },
+                        new
+                        {
+                            Id = 247,
+                            KategorijaId = 3,
+                            Naziv = "Artikal 247",
+                            Sifra = "8600000000247",
+                            StanjeNaLageru = 100
+                        },
+                        new
+                        {
+                            Id = 248,
+                            KategorijaId = 4,
+                            Naziv = "Artikal 248",
+                            Sifra = "8600000000248",
+                            StanjeNaLageru = 100
+                        },
+                        new
+                        {
+                            Id = 249,
+                            KategorijaId = 5,
+                            Naziv = "Artikal 249",
+                            Sifra = "8600000000249",
+                            StanjeNaLageru = 100
+                        },
+                        new
+                        {
+                            Id = 250,
+                            KategorijaId = 1,
+                            Naziv = "Artikal 250",
+                            Sifra = "8600000000250",
+                            StanjeNaLageru = 100
+                        },
+                        new
+                        {
+                            Id = 251,
+                            KategorijaId = 2,
+                            Naziv = "Artikal 251",
+                            Sifra = "8600000000251",
+                            StanjeNaLageru = 100
+                        },
+                        new
+                        {
+                            Id = 252,
+                            KategorijaId = 3,
+                            Naziv = "Artikal 252",
+                            Sifra = "8600000000252",
+                            StanjeNaLageru = 100
+                        },
+                        new
+                        {
+                            Id = 253,
+                            KategorijaId = 4,
+                            Naziv = "Artikal 253",
+                            Sifra = "8600000000253",
+                            StanjeNaLageru = 100
+                        },
+                        new
+                        {
+                            Id = 254,
+                            KategorijaId = 5,
+                            Naziv = "Artikal 254",
+                            Sifra = "8600000000254",
+                            StanjeNaLageru = 100
+                        },
+                        new
+                        {
+                            Id = 255,
+                            KategorijaId = 1,
+                            Naziv = "Artikal 255",
+                            Sifra = "8600000000255",
+                            StanjeNaLageru = 100
+                        },
+                        new
+                        {
+                            Id = 256,
+                            KategorijaId = 2,
+                            Naziv = "Artikal 256",
+                            Sifra = "8600000000256",
+                            StanjeNaLageru = 100
+                        },
+                        new
+                        {
+                            Id = 257,
+                            KategorijaId = 3,
+                            Naziv = "Artikal 257",
+                            Sifra = "8600000000257",
+                            StanjeNaLageru = 100
+                        },
+                        new
+                        {
+                            Id = 258,
+                            KategorijaId = 4,
+                            Naziv = "Artikal 258",
+                            Sifra = "8600000000258",
+                            StanjeNaLageru = 100
+                        },
+                        new
+                        {
+                            Id = 259,
+                            KategorijaId = 5,
+                            Naziv = "Artikal 259",
+                            Sifra = "8600000000259",
+                            StanjeNaLageru = 100
+                        },
+                        new
+                        {
+                            Id = 260,
+                            KategorijaId = 1,
+                            Naziv = "Artikal 260",
+                            Sifra = "8600000000260",
+                            StanjeNaLageru = 100
+                        },
+                        new
+                        {
+                            Id = 261,
+                            KategorijaId = 2,
+                            Naziv = "Artikal 261",
+                            Sifra = "8600000000261",
+                            StanjeNaLageru = 100
+                        },
+                        new
+                        {
+                            Id = 262,
+                            KategorijaId = 3,
+                            Naziv = "Artikal 262",
+                            Sifra = "8600000000262",
+                            StanjeNaLageru = 100
+                        },
+                        new
+                        {
+                            Id = 263,
+                            KategorijaId = 4,
+                            Naziv = "Artikal 263",
+                            Sifra = "8600000000263",
+                            StanjeNaLageru = 100
+                        },
+                        new
+                        {
+                            Id = 264,
+                            KategorijaId = 5,
+                            Naziv = "Artikal 264",
+                            Sifra = "8600000000264",
+                            StanjeNaLageru = 100
+                        },
+                        new
+                        {
+                            Id = 265,
+                            KategorijaId = 1,
+                            Naziv = "Artikal 265",
+                            Sifra = "8600000000265",
+                            StanjeNaLageru = 100
+                        },
+                        new
+                        {
+                            Id = 266,
+                            KategorijaId = 2,
+                            Naziv = "Artikal 266",
+                            Sifra = "8600000000266",
+                            StanjeNaLageru = 100
+                        },
+                        new
+                        {
+                            Id = 267,
+                            KategorijaId = 3,
+                            Naziv = "Artikal 267",
+                            Sifra = "8600000000267",
+                            StanjeNaLageru = 100
+                        },
+                        new
+                        {
+                            Id = 268,
+                            KategorijaId = 4,
+                            Naziv = "Artikal 268",
+                            Sifra = "8600000000268",
+                            StanjeNaLageru = 100
+                        },
+                        new
+                        {
+                            Id = 269,
+                            KategorijaId = 5,
+                            Naziv = "Artikal 269",
+                            Sifra = "8600000000269",
+                            StanjeNaLageru = 100
+                        },
+                        new
+                        {
+                            Id = 270,
+                            KategorijaId = 1,
+                            Naziv = "Artikal 270",
+                            Sifra = "8600000000270",
+                            StanjeNaLageru = 100
+                        },
+                        new
+                        {
+                            Id = 271,
+                            KategorijaId = 2,
+                            Naziv = "Artikal 271",
+                            Sifra = "8600000000271",
+                            StanjeNaLageru = 100
+                        },
+                        new
+                        {
+                            Id = 272,
+                            KategorijaId = 3,
+                            Naziv = "Artikal 272",
+                            Sifra = "8600000000272",
+                            StanjeNaLageru = 100
+                        },
+                        new
+                        {
+                            Id = 273,
+                            KategorijaId = 4,
+                            Naziv = "Artikal 273",
+                            Sifra = "8600000000273",
+                            StanjeNaLageru = 100
+                        },
+                        new
+                        {
+                            Id = 274,
+                            KategorijaId = 5,
+                            Naziv = "Artikal 274",
+                            Sifra = "8600000000274",
+                            StanjeNaLageru = 100
+                        },
+                        new
+                        {
+                            Id = 275,
+                            KategorijaId = 1,
+                            Naziv = "Artikal 275",
+                            Sifra = "8600000000275",
+                            StanjeNaLageru = 100
+                        },
+                        new
+                        {
+                            Id = 276,
+                            KategorijaId = 2,
+                            Naziv = "Artikal 276",
+                            Sifra = "8600000000276",
+                            StanjeNaLageru = 100
+                        },
+                        new
+                        {
+                            Id = 277,
+                            KategorijaId = 3,
+                            Naziv = "Artikal 277",
+                            Sifra = "8600000000277",
+                            StanjeNaLageru = 100
+                        },
+                        new
+                        {
+                            Id = 278,
+                            KategorijaId = 4,
+                            Naziv = "Artikal 278",
+                            Sifra = "8600000000278",
+                            StanjeNaLageru = 100
+                        },
+                        new
+                        {
+                            Id = 279,
+                            KategorijaId = 5,
+                            Naziv = "Artikal 279",
+                            Sifra = "8600000000279",
+                            StanjeNaLageru = 100
+                        },
+                        new
+                        {
+                            Id = 280,
+                            KategorijaId = 1,
+                            Naziv = "Artikal 280",
+                            Sifra = "8600000000280",
+                            StanjeNaLageru = 100
+                        },
+                        new
+                        {
+                            Id = 281,
+                            KategorijaId = 2,
+                            Naziv = "Artikal 281",
+                            Sifra = "8600000000281",
+                            StanjeNaLageru = 100
+                        },
+                        new
+                        {
+                            Id = 282,
+                            KategorijaId = 3,
+                            Naziv = "Artikal 282",
+                            Sifra = "8600000000282",
+                            StanjeNaLageru = 100
+                        },
+                        new
+                        {
+                            Id = 283,
+                            KategorijaId = 4,
+                            Naziv = "Artikal 283",
+                            Sifra = "8600000000283",
+                            StanjeNaLageru = 100
+                        },
+                        new
+                        {
+                            Id = 284,
+                            KategorijaId = 5,
+                            Naziv = "Artikal 284",
+                            Sifra = "8600000000284",
+                            StanjeNaLageru = 100
+                        },
+                        new
+                        {
+                            Id = 285,
+                            KategorijaId = 1,
+                            Naziv = "Artikal 285",
+                            Sifra = "8600000000285",
+                            StanjeNaLageru = 100
+                        },
+                        new
+                        {
+                            Id = 286,
+                            KategorijaId = 2,
+                            Naziv = "Artikal 286",
+                            Sifra = "8600000000286",
+                            StanjeNaLageru = 100
+                        },
+                        new
+                        {
+                            Id = 287,
+                            KategorijaId = 3,
+                            Naziv = "Artikal 287",
+                            Sifra = "8600000000287",
+                            StanjeNaLageru = 100
+                        },
+                        new
+                        {
+                            Id = 288,
+                            KategorijaId = 4,
+                            Naziv = "Artikal 288",
+                            Sifra = "8600000000288",
+                            StanjeNaLageru = 100
+                        },
+                        new
+                        {
+                            Id = 289,
+                            KategorijaId = 5,
+                            Naziv = "Artikal 289",
+                            Sifra = "8600000000289",
+                            StanjeNaLageru = 100
+                        },
+                        new
+                        {
+                            Id = 290,
+                            KategorijaId = 1,
+                            Naziv = "Artikal 290",
+                            Sifra = "8600000000290",
+                            StanjeNaLageru = 100
+                        },
+                        new
+                        {
+                            Id = 291,
+                            KategorijaId = 2,
+                            Naziv = "Artikal 291",
+                            Sifra = "8600000000291",
+                            StanjeNaLageru = 100
+                        },
+                        new
+                        {
+                            Id = 292,
+                            KategorijaId = 3,
+                            Naziv = "Artikal 292",
+                            Sifra = "8600000000292",
+                            StanjeNaLageru = 100
+                        },
+                        new
+                        {
+                            Id = 293,
+                            KategorijaId = 4,
+                            Naziv = "Artikal 293",
+                            Sifra = "8600000000293",
+                            StanjeNaLageru = 100
+                        },
+                        new
+                        {
+                            Id = 294,
+                            KategorijaId = 5,
+                            Naziv = "Artikal 294",
+                            Sifra = "8600000000294",
+                            StanjeNaLageru = 100
+                        },
+                        new
+                        {
+                            Id = 295,
+                            KategorijaId = 1,
+                            Naziv = "Artikal 295",
+                            Sifra = "8600000000295",
+                            StanjeNaLageru = 100
+                        },
+                        new
+                        {
+                            Id = 296,
+                            KategorijaId = 2,
+                            Naziv = "Artikal 296",
+                            Sifra = "8600000000296",
+                            StanjeNaLageru = 100
+                        },
+                        new
+                        {
+                            Id = 297,
+                            KategorijaId = 3,
+                            Naziv = "Artikal 297",
+                            Sifra = "8600000000297",
+                            StanjeNaLageru = 100
+                        },
+                        new
+                        {
+                            Id = 298,
+                            KategorijaId = 4,
+                            Naziv = "Artikal 298",
+                            Sifra = "8600000000298",
+                            StanjeNaLageru = 100
+                        },
+                        new
+                        {
+                            Id = 299,
+                            KategorijaId = 5,
+                            Naziv = "Artikal 299",
+                            Sifra = "8600000000299",
+                            StanjeNaLageru = 100
+                        },
+                        new
+                        {
+                            Id = 300,
+                            KategorijaId = 1,
+                            Naziv = "Artikal 300",
+                            Sifra = "8600000000300",
+                            StanjeNaLageru = 100
+                        },
+                        new
+                        {
+                            Id = 301,
+                            KategorijaId = 2,
+                            Naziv = "Artikal 301",
+                            Sifra = "8600000000301",
+                            StanjeNaLageru = 100
+                        },
+                        new
+                        {
+                            Id = 302,
+                            KategorijaId = 3,
+                            Naziv = "Artikal 302",
+                            Sifra = "8600000000302",
+                            StanjeNaLageru = 100
+                        },
+                        new
+                        {
+                            Id = 303,
+                            KategorijaId = 4,
+                            Naziv = "Artikal 303",
+                            Sifra = "8600000000303",
+                            StanjeNaLageru = 100
+                        },
+                        new
+                        {
+                            Id = 304,
+                            KategorijaId = 5,
+                            Naziv = "Artikal 304",
+                            Sifra = "8600000000304",
+                            StanjeNaLageru = 100
+                        },
+                        new
+                        {
+                            Id = 305,
+                            KategorijaId = 1,
+                            Naziv = "Artikal 305",
+                            Sifra = "8600000000305",
+                            StanjeNaLageru = 100
+                        },
+                        new
+                        {
+                            Id = 306,
+                            KategorijaId = 2,
+                            Naziv = "Artikal 306",
+                            Sifra = "8600000000306",
+                            StanjeNaLageru = 100
+                        },
+                        new
+                        {
+                            Id = 307,
+                            KategorijaId = 3,
+                            Naziv = "Artikal 307",
+                            Sifra = "8600000000307",
+                            StanjeNaLageru = 100
+                        },
+                        new
+                        {
+                            Id = 308,
+                            KategorijaId = 4,
+                            Naziv = "Artikal 308",
+                            Sifra = "8600000000308",
+                            StanjeNaLageru = 100
+                        },
+                        new
+                        {
+                            Id = 309,
+                            KategorijaId = 5,
+                            Naziv = "Artikal 309",
+                            Sifra = "8600000000309",
+                            StanjeNaLageru = 100
+                        },
+                        new
+                        {
+                            Id = 310,
+                            KategorijaId = 1,
+                            Naziv = "Artikal 310",
+                            Sifra = "8600000000310",
+                            StanjeNaLageru = 100
+                        },
+                        new
+                        {
+                            Id = 311,
+                            KategorijaId = 2,
+                            Naziv = "Artikal 311",
+                            Sifra = "8600000000311",
+                            StanjeNaLageru = 100
+                        },
+                        new
+                        {
+                            Id = 312,
+                            KategorijaId = 3,
+                            Naziv = "Artikal 312",
+                            Sifra = "8600000000312",
+                            StanjeNaLageru = 100
+                        },
+                        new
+                        {
+                            Id = 313,
+                            KategorijaId = 4,
+                            Naziv = "Artikal 313",
+                            Sifra = "8600000000313",
+                            StanjeNaLageru = 100
+                        },
+                        new
+                        {
+                            Id = 314,
+                            KategorijaId = 5,
+                            Naziv = "Artikal 314",
+                            Sifra = "8600000000314",
+                            StanjeNaLageru = 100
+                        },
+                        new
+                        {
+                            Id = 315,
+                            KategorijaId = 1,
+                            Naziv = "Artikal 315",
+                            Sifra = "8600000000315",
+                            StanjeNaLageru = 100
+                        },
+                        new
+                        {
+                            Id = 316,
+                            KategorijaId = 2,
+                            Naziv = "Artikal 316",
+                            Sifra = "8600000000316",
+                            StanjeNaLageru = 100
+                        },
+                        new
+                        {
+                            Id = 317,
+                            KategorijaId = 3,
+                            Naziv = "Artikal 317",
+                            Sifra = "8600000000317",
+                            StanjeNaLageru = 100
+                        },
+                        new
+                        {
+                            Id = 318,
+                            KategorijaId = 4,
+                            Naziv = "Artikal 318",
+                            Sifra = "8600000000318",
+                            StanjeNaLageru = 100
+                        },
+                        new
+                        {
+                            Id = 319,
+                            KategorijaId = 5,
+                            Naziv = "Artikal 319",
+                            Sifra = "8600000000319",
+                            StanjeNaLageru = 100
+                        },
+                        new
+                        {
+                            Id = 320,
+                            KategorijaId = 1,
+                            Naziv = "Artikal 320",
+                            Sifra = "8600000000320",
+                            StanjeNaLageru = 100
+                        },
+                        new
+                        {
+                            Id = 321,
+                            KategorijaId = 2,
+                            Naziv = "Artikal 321",
+                            Sifra = "8600000000321",
+                            StanjeNaLageru = 100
+                        },
+                        new
+                        {
+                            Id = 322,
+                            KategorijaId = 3,
+                            Naziv = "Artikal 322",
+                            Sifra = "8600000000322",
+                            StanjeNaLageru = 100
+                        },
+                        new
+                        {
+                            Id = 323,
+                            KategorijaId = 4,
+                            Naziv = "Artikal 323",
+                            Sifra = "8600000000323",
+                            StanjeNaLageru = 100
+                        },
+                        new
+                        {
+                            Id = 324,
+                            KategorijaId = 5,
+                            Naziv = "Artikal 324",
+                            Sifra = "8600000000324",
+                            StanjeNaLageru = 100
+                        },
+                        new
+                        {
+                            Id = 325,
+                            KategorijaId = 1,
+                            Naziv = "Artikal 325",
+                            Sifra = "8600000000325",
+                            StanjeNaLageru = 100
+                        },
+                        new
+                        {
+                            Id = 326,
+                            KategorijaId = 2,
+                            Naziv = "Artikal 326",
+                            Sifra = "8600000000326",
+                            StanjeNaLageru = 100
+                        },
+                        new
+                        {
+                            Id = 327,
+                            KategorijaId = 3,
+                            Naziv = "Artikal 327",
+                            Sifra = "8600000000327",
+                            StanjeNaLageru = 100
+                        },
+                        new
+                        {
+                            Id = 328,
+                            KategorijaId = 4,
+                            Naziv = "Artikal 328",
+                            Sifra = "8600000000328",
+                            StanjeNaLageru = 100
+                        },
+                        new
+                        {
+                            Id = 329,
+                            KategorijaId = 5,
+                            Naziv = "Artikal 329",
+                            Sifra = "8600000000329",
+                            StanjeNaLageru = 100
+                        },
+                        new
+                        {
+                            Id = 330,
+                            KategorijaId = 1,
+                            Naziv = "Artikal 330",
+                            Sifra = "8600000000330",
+                            StanjeNaLageru = 100
+                        },
+                        new
+                        {
+                            Id = 331,
+                            KategorijaId = 2,
+                            Naziv = "Artikal 331",
+                            Sifra = "8600000000331",
+                            StanjeNaLageru = 100
+                        },
+                        new
+                        {
+                            Id = 332,
+                            KategorijaId = 3,
+                            Naziv = "Artikal 332",
+                            Sifra = "8600000000332",
+                            StanjeNaLageru = 100
+                        },
+                        new
+                        {
+                            Id = 333,
+                            KategorijaId = 4,
+                            Naziv = "Artikal 333",
+                            Sifra = "8600000000333",
+                            StanjeNaLageru = 100
+                        },
+                        new
+                        {
+                            Id = 334,
+                            KategorijaId = 5,
+                            Naziv = "Artikal 334",
+                            Sifra = "8600000000334",
+                            StanjeNaLageru = 100
+                        },
+                        new
+                        {
+                            Id = 335,
+                            KategorijaId = 1,
+                            Naziv = "Artikal 335",
+                            Sifra = "8600000000335",
+                            StanjeNaLageru = 100
+                        },
+                        new
+                        {
+                            Id = 336,
+                            KategorijaId = 2,
+                            Naziv = "Artikal 336",
+                            Sifra = "8600000000336",
+                            StanjeNaLageru = 100
+                        },
+                        new
+                        {
+                            Id = 337,
+                            KategorijaId = 3,
+                            Naziv = "Artikal 337",
+                            Sifra = "8600000000337",
+                            StanjeNaLageru = 100
+                        },
+                        new
+                        {
+                            Id = 338,
+                            KategorijaId = 4,
+                            Naziv = "Artikal 338",
+                            Sifra = "8600000000338",
+                            StanjeNaLageru = 100
+                        },
+                        new
+                        {
+                            Id = 339,
+                            KategorijaId = 5,
+                            Naziv = "Artikal 339",
+                            Sifra = "8600000000339",
+                            StanjeNaLageru = 100
+                        },
+                        new
+                        {
+                            Id = 340,
+                            KategorijaId = 1,
+                            Naziv = "Artikal 340",
+                            Sifra = "8600000000340",
+                            StanjeNaLageru = 100
+                        },
+                        new
+                        {
+                            Id = 341,
+                            KategorijaId = 2,
+                            Naziv = "Artikal 341",
+                            Sifra = "8600000000341",
+                            StanjeNaLageru = 100
+                        },
+                        new
+                        {
+                            Id = 342,
+                            KategorijaId = 3,
+                            Naziv = "Artikal 342",
+                            Sifra = "8600000000342",
+                            StanjeNaLageru = 100
+                        },
+                        new
+                        {
+                            Id = 343,
+                            KategorijaId = 4,
+                            Naziv = "Artikal 343",
+                            Sifra = "8600000000343",
+                            StanjeNaLageru = 100
+                        },
+                        new
+                        {
+                            Id = 344,
+                            KategorijaId = 5,
+                            Naziv = "Artikal 344",
+                            Sifra = "8600000000344",
+                            StanjeNaLageru = 100
+                        },
+                        new
+                        {
+                            Id = 345,
+                            KategorijaId = 1,
+                            Naziv = "Artikal 345",
+                            Sifra = "8600000000345",
+                            StanjeNaLageru = 100
+                        },
+                        new
+                        {
+                            Id = 346,
+                            KategorijaId = 2,
+                            Naziv = "Artikal 346",
+                            Sifra = "8600000000346",
+                            StanjeNaLageru = 100
+                        },
+                        new
+                        {
+                            Id = 347,
+                            KategorijaId = 3,
+                            Naziv = "Artikal 347",
+                            Sifra = "8600000000347",
+                            StanjeNaLageru = 100
+                        },
+                        new
+                        {
+                            Id = 348,
+                            KategorijaId = 4,
+                            Naziv = "Artikal 348",
+                            Sifra = "8600000000348",
+                            StanjeNaLageru = 100
+                        },
+                        new
+                        {
+                            Id = 349,
+                            KategorijaId = 5,
+                            Naziv = "Artikal 349",
+                            Sifra = "8600000000349",
+                            StanjeNaLageru = 100
+                        },
+                        new
+                        {
+                            Id = 350,
+                            KategorijaId = 1,
+                            Naziv = "Artikal 350",
+                            Sifra = "8600000000350",
+                            StanjeNaLageru = 100
+                        },
+                        new
+                        {
+                            Id = 351,
+                            KategorijaId = 2,
+                            Naziv = "Artikal 351",
+                            Sifra = "8600000000351",
+                            StanjeNaLageru = 100
+                        },
+                        new
+                        {
+                            Id = 352,
+                            KategorijaId = 3,
+                            Naziv = "Artikal 352",
+                            Sifra = "8600000000352",
+                            StanjeNaLageru = 100
+                        },
+                        new
+                        {
+                            Id = 353,
+                            KategorijaId = 4,
+                            Naziv = "Artikal 353",
+                            Sifra = "8600000000353",
+                            StanjeNaLageru = 100
+                        },
+                        new
+                        {
+                            Id = 354,
+                            KategorijaId = 5,
+                            Naziv = "Artikal 354",
+                            Sifra = "8600000000354",
+                            StanjeNaLageru = 100
+                        },
+                        new
+                        {
+                            Id = 355,
+                            KategorijaId = 1,
+                            Naziv = "Artikal 355",
+                            Sifra = "8600000000355",
+                            StanjeNaLageru = 100
+                        },
+                        new
+                        {
+                            Id = 356,
+                            KategorijaId = 2,
+                            Naziv = "Artikal 356",
+                            Sifra = "8600000000356",
+                            StanjeNaLageru = 100
+                        },
+                        new
+                        {
+                            Id = 357,
+                            KategorijaId = 3,
+                            Naziv = "Artikal 357",
+                            Sifra = "8600000000357",
+                            StanjeNaLageru = 100
+                        },
+                        new
+                        {
+                            Id = 358,
+                            KategorijaId = 4,
+                            Naziv = "Artikal 358",
+                            Sifra = "8600000000358",
+                            StanjeNaLageru = 100
+                        },
+                        new
+                        {
+                            Id = 359,
+                            KategorijaId = 5,
+                            Naziv = "Artikal 359",
+                            Sifra = "8600000000359",
+                            StanjeNaLageru = 100
+                        },
+                        new
+                        {
+                            Id = 360,
+                            KategorijaId = 1,
+                            Naziv = "Artikal 360",
+                            Sifra = "8600000000360",
+                            StanjeNaLageru = 100
+                        },
+                        new
+                        {
+                            Id = 361,
+                            KategorijaId = 2,
+                            Naziv = "Artikal 361",
+                            Sifra = "8600000000361",
+                            StanjeNaLageru = 100
+                        },
+                        new
+                        {
+                            Id = 362,
+                            KategorijaId = 3,
+                            Naziv = "Artikal 362",
+                            Sifra = "8600000000362",
+                            StanjeNaLageru = 100
+                        },
+                        new
+                        {
+                            Id = 363,
+                            KategorijaId = 4,
+                            Naziv = "Artikal 363",
+                            Sifra = "8600000000363",
+                            StanjeNaLageru = 100
+                        },
+                        new
+                        {
+                            Id = 364,
+                            KategorijaId = 5,
+                            Naziv = "Artikal 364",
+                            Sifra = "8600000000364",
+                            StanjeNaLageru = 100
+                        },
+                        new
+                        {
+                            Id = 365,
+                            KategorijaId = 1,
+                            Naziv = "Artikal 365",
+                            Sifra = "8600000000365",
+                            StanjeNaLageru = 100
+                        },
+                        new
+                        {
+                            Id = 366,
+                            KategorijaId = 2,
+                            Naziv = "Artikal 366",
+                            Sifra = "8600000000366",
+                            StanjeNaLageru = 100
+                        },
+                        new
+                        {
+                            Id = 367,
+                            KategorijaId = 3,
+                            Naziv = "Artikal 367",
+                            Sifra = "8600000000367",
+                            StanjeNaLageru = 100
+                        },
+                        new
+                        {
+                            Id = 368,
+                            KategorijaId = 4,
+                            Naziv = "Artikal 368",
+                            Sifra = "8600000000368",
+                            StanjeNaLageru = 100
+                        },
+                        new
+                        {
+                            Id = 369,
+                            KategorijaId = 5,
+                            Naziv = "Artikal 369",
+                            Sifra = "8600000000369",
+                            StanjeNaLageru = 100
+                        },
+                        new
+                        {
+                            Id = 370,
+                            KategorijaId = 1,
+                            Naziv = "Artikal 370",
+                            Sifra = "8600000000370",
+                            StanjeNaLageru = 100
+                        },
+                        new
+                        {
+                            Id = 371,
+                            KategorijaId = 2,
+                            Naziv = "Artikal 371",
+                            Sifra = "8600000000371",
+                            StanjeNaLageru = 100
+                        },
+                        new
+                        {
+                            Id = 372,
+                            KategorijaId = 3,
+                            Naziv = "Artikal 372",
+                            Sifra = "8600000000372",
+                            StanjeNaLageru = 100
+                        },
+                        new
+                        {
+                            Id = 373,
+                            KategorijaId = 4,
+                            Naziv = "Artikal 373",
+                            Sifra = "8600000000373",
+                            StanjeNaLageru = 100
+                        },
+                        new
+                        {
+                            Id = 374,
+                            KategorijaId = 5,
+                            Naziv = "Artikal 374",
+                            Sifra = "8600000000374",
+                            StanjeNaLageru = 100
+                        },
+                        new
+                        {
+                            Id = 375,
+                            KategorijaId = 1,
+                            Naziv = "Artikal 375",
+                            Sifra = "8600000000375",
+                            StanjeNaLageru = 100
+                        },
+                        new
+                        {
+                            Id = 376,
+                            KategorijaId = 2,
+                            Naziv = "Artikal 376",
+                            Sifra = "8600000000376",
+                            StanjeNaLageru = 100
+                        },
+                        new
+                        {
+                            Id = 377,
+                            KategorijaId = 3,
+                            Naziv = "Artikal 377",
+                            Sifra = "8600000000377",
+                            StanjeNaLageru = 100
+                        },
+                        new
+                        {
+                            Id = 378,
+                            KategorijaId = 4,
+                            Naziv = "Artikal 378",
+                            Sifra = "8600000000378",
+                            StanjeNaLageru = 100
+                        },
+                        new
+                        {
+                            Id = 379,
+                            KategorijaId = 5,
+                            Naziv = "Artikal 379",
+                            Sifra = "8600000000379",
+                            StanjeNaLageru = 100
+                        },
+                        new
+                        {
+                            Id = 380,
+                            KategorijaId = 1,
+                            Naziv = "Artikal 380",
+                            Sifra = "8600000000380",
+                            StanjeNaLageru = 100
+                        },
+                        new
+                        {
+                            Id = 381,
+                            KategorijaId = 2,
+                            Naziv = "Artikal 381",
+                            Sifra = "8600000000381",
+                            StanjeNaLageru = 100
+                        },
+                        new
+                        {
+                            Id = 382,
+                            KategorijaId = 3,
+                            Naziv = "Artikal 382",
+                            Sifra = "8600000000382",
+                            StanjeNaLageru = 100
+                        },
+                        new
+                        {
+                            Id = 383,
+                            KategorijaId = 4,
+                            Naziv = "Artikal 383",
+                            Sifra = "8600000000383",
+                            StanjeNaLageru = 100
+                        },
+                        new
+                        {
+                            Id = 384,
+                            KategorijaId = 5,
+                            Naziv = "Artikal 384",
+                            Sifra = "8600000000384",
+                            StanjeNaLageru = 100
+                        },
+                        new
+                        {
+                            Id = 385,
+                            KategorijaId = 1,
+                            Naziv = "Artikal 385",
+                            Sifra = "8600000000385",
+                            StanjeNaLageru = 100
+                        },
+                        new
+                        {
+                            Id = 386,
+                            KategorijaId = 2,
+                            Naziv = "Artikal 386",
+                            Sifra = "8600000000386",
+                            StanjeNaLageru = 100
+                        },
+                        new
+                        {
+                            Id = 387,
+                            KategorijaId = 3,
+                            Naziv = "Artikal 387",
+                            Sifra = "8600000000387",
+                            StanjeNaLageru = 100
+                        },
+                        new
+                        {
+                            Id = 388,
+                            KategorijaId = 4,
+                            Naziv = "Artikal 388",
+                            Sifra = "8600000000388",
+                            StanjeNaLageru = 100
+                        },
+                        new
+                        {
+                            Id = 389,
+                            KategorijaId = 5,
+                            Naziv = "Artikal 389",
+                            Sifra = "8600000000389",
+                            StanjeNaLageru = 100
+                        },
+                        new
+                        {
+                            Id = 390,
+                            KategorijaId = 1,
+                            Naziv = "Artikal 390",
+                            Sifra = "8600000000390",
+                            StanjeNaLageru = 100
+                        },
+                        new
+                        {
+                            Id = 391,
+                            KategorijaId = 2,
+                            Naziv = "Artikal 391",
+                            Sifra = "8600000000391",
+                            StanjeNaLageru = 100
+                        },
+                        new
+                        {
+                            Id = 392,
+                            KategorijaId = 3,
+                            Naziv = "Artikal 392",
+                            Sifra = "8600000000392",
+                            StanjeNaLageru = 100
+                        },
+                        new
+                        {
+                            Id = 393,
+                            KategorijaId = 4,
+                            Naziv = "Artikal 393",
+                            Sifra = "8600000000393",
+                            StanjeNaLageru = 100
+                        },
+                        new
+                        {
+                            Id = 394,
+                            KategorijaId = 5,
+                            Naziv = "Artikal 394",
+                            Sifra = "8600000000394",
+                            StanjeNaLageru = 100
+                        },
+                        new
+                        {
+                            Id = 395,
+                            KategorijaId = 1,
+                            Naziv = "Artikal 395",
+                            Sifra = "8600000000395",
+                            StanjeNaLageru = 100
+                        },
+                        new
+                        {
+                            Id = 396,
+                            KategorijaId = 2,
+                            Naziv = "Artikal 396",
+                            Sifra = "8600000000396",
+                            StanjeNaLageru = 100
+                        },
+                        new
+                        {
+                            Id = 397,
+                            KategorijaId = 3,
+                            Naziv = "Artikal 397",
+                            Sifra = "8600000000397",
+                            StanjeNaLageru = 100
+                        },
+                        new
+                        {
+                            Id = 398,
+                            KategorijaId = 4,
+                            Naziv = "Artikal 398",
+                            Sifra = "8600000000398",
+                            StanjeNaLageru = 100
+                        },
+                        new
+                        {
+                            Id = 399,
+                            KategorijaId = 5,
+                            Naziv = "Artikal 399",
+                            Sifra = "8600000000399",
+                            StanjeNaLageru = 100
+                        },
+                        new
+                        {
+                            Id = 400,
+                            KategorijaId = 1,
+                            Naziv = "Artikal 400",
+                            Sifra = "8600000000400",
+                            StanjeNaLageru = 100
+                        },
+                        new
+                        {
+                            Id = 401,
+                            KategorijaId = 2,
+                            Naziv = "Artikal 401",
+                            Sifra = "8600000000401",
+                            StanjeNaLageru = 100
+                        },
+                        new
+                        {
+                            Id = 402,
+                            KategorijaId = 3,
+                            Naziv = "Artikal 402",
+                            Sifra = "8600000000402",
+                            StanjeNaLageru = 100
+                        },
+                        new
+                        {
+                            Id = 403,
+                            KategorijaId = 4,
+                            Naziv = "Artikal 403",
+                            Sifra = "8600000000403",
+                            StanjeNaLageru = 100
+                        },
+                        new
+                        {
+                            Id = 404,
+                            KategorijaId = 5,
+                            Naziv = "Artikal 404",
+                            Sifra = "8600000000404",
+                            StanjeNaLageru = 100
+                        },
+                        new
+                        {
+                            Id = 405,
+                            KategorijaId = 1,
+                            Naziv = "Artikal 405",
+                            Sifra = "8600000000405",
+                            StanjeNaLageru = 100
+                        },
+                        new
+                        {
+                            Id = 406,
+                            KategorijaId = 2,
+                            Naziv = "Artikal 406",
+                            Sifra = "8600000000406",
+                            StanjeNaLageru = 100
+                        },
+                        new
+                        {
+                            Id = 407,
+                            KategorijaId = 3,
+                            Naziv = "Artikal 407",
+                            Sifra = "8600000000407",
+                            StanjeNaLageru = 100
+                        },
+                        new
+                        {
+                            Id = 408,
+                            KategorijaId = 4,
+                            Naziv = "Artikal 408",
+                            Sifra = "8600000000408",
+                            StanjeNaLageru = 100
+                        },
+                        new
+                        {
+                            Id = 409,
+                            KategorijaId = 5,
+                            Naziv = "Artikal 409",
+                            Sifra = "8600000000409",
+                            StanjeNaLageru = 100
+                        },
+                        new
+                        {
+                            Id = 410,
+                            KategorijaId = 1,
+                            Naziv = "Artikal 410",
+                            Sifra = "8600000000410",
+                            StanjeNaLageru = 100
+                        },
+                        new
+                        {
+                            Id = 411,
+                            KategorijaId = 2,
+                            Naziv = "Artikal 411",
+                            Sifra = "8600000000411",
+                            StanjeNaLageru = 100
+                        },
+                        new
+                        {
+                            Id = 412,
+                            KategorijaId = 3,
+                            Naziv = "Artikal 412",
+                            Sifra = "8600000000412",
+                            StanjeNaLageru = 100
+                        },
+                        new
+                        {
+                            Id = 413,
+                            KategorijaId = 4,
+                            Naziv = "Artikal 413",
+                            Sifra = "8600000000413",
+                            StanjeNaLageru = 100
+                        },
+                        new
+                        {
+                            Id = 414,
+                            KategorijaId = 5,
+                            Naziv = "Artikal 414",
+                            Sifra = "8600000000414",
+                            StanjeNaLageru = 100
+                        },
+                        new
+                        {
+                            Id = 415,
+                            KategorijaId = 1,
+                            Naziv = "Artikal 415",
+                            Sifra = "8600000000415",
+                            StanjeNaLageru = 100
+                        },
+                        new
+                        {
+                            Id = 416,
+                            KategorijaId = 2,
+                            Naziv = "Artikal 416",
+                            Sifra = "8600000000416",
+                            StanjeNaLageru = 100
+                        },
+                        new
+                        {
+                            Id = 417,
+                            KategorijaId = 3,
+                            Naziv = "Artikal 417",
+                            Sifra = "8600000000417",
+                            StanjeNaLageru = 100
+                        },
+                        new
+                        {
+                            Id = 418,
+                            KategorijaId = 4,
+                            Naziv = "Artikal 418",
+                            Sifra = "8600000000418",
+                            StanjeNaLageru = 100
+                        },
+                        new
+                        {
+                            Id = 419,
+                            KategorijaId = 5,
+                            Naziv = "Artikal 419",
+                            Sifra = "8600000000419",
+                            StanjeNaLageru = 100
+                        },
+                        new
+                        {
+                            Id = 420,
+                            KategorijaId = 1,
+                            Naziv = "Artikal 420",
+                            Sifra = "8600000000420",
+                            StanjeNaLageru = 100
+                        },
+                        new
+                        {
+                            Id = 421,
+                            KategorijaId = 2,
+                            Naziv = "Artikal 421",
+                            Sifra = "8600000000421",
+                            StanjeNaLageru = 100
+                        },
+                        new
+                        {
+                            Id = 422,
+                            KategorijaId = 3,
+                            Naziv = "Artikal 422",
+                            Sifra = "8600000000422",
+                            StanjeNaLageru = 100
+                        },
+                        new
+                        {
+                            Id = 423,
+                            KategorijaId = 4,
+                            Naziv = "Artikal 423",
+                            Sifra = "8600000000423",
+                            StanjeNaLageru = 100
+                        },
+                        new
+                        {
+                            Id = 424,
+                            KategorijaId = 5,
+                            Naziv = "Artikal 424",
+                            Sifra = "8600000000424",
+                            StanjeNaLageru = 100
+                        },
+                        new
+                        {
+                            Id = 425,
+                            KategorijaId = 1,
+                            Naziv = "Artikal 425",
+                            Sifra = "8600000000425",
+                            StanjeNaLageru = 100
+                        },
+                        new
+                        {
+                            Id = 426,
+                            KategorijaId = 2,
+                            Naziv = "Artikal 426",
+                            Sifra = "8600000000426",
+                            StanjeNaLageru = 100
+                        },
+                        new
+                        {
+                            Id = 427,
+                            KategorijaId = 3,
+                            Naziv = "Artikal 427",
+                            Sifra = "8600000000427",
+                            StanjeNaLageru = 100
+                        },
+                        new
+                        {
+                            Id = 428,
+                            KategorijaId = 4,
+                            Naziv = "Artikal 428",
+                            Sifra = "8600000000428",
+                            StanjeNaLageru = 100
+                        },
+                        new
+                        {
+                            Id = 429,
+                            KategorijaId = 5,
+                            Naziv = "Artikal 429",
+                            Sifra = "8600000000429",
+                            StanjeNaLageru = 100
+                        },
+                        new
+                        {
+                            Id = 430,
+                            KategorijaId = 1,
+                            Naziv = "Artikal 430",
+                            Sifra = "8600000000430",
+                            StanjeNaLageru = 100
+                        },
+                        new
+                        {
+                            Id = 431,
+                            KategorijaId = 2,
+                            Naziv = "Artikal 431",
+                            Sifra = "8600000000431",
+                            StanjeNaLageru = 100
+                        },
+                        new
+                        {
+                            Id = 432,
+                            KategorijaId = 3,
+                            Naziv = "Artikal 432",
+                            Sifra = "8600000000432",
+                            StanjeNaLageru = 100
+                        },
+                        new
+                        {
+                            Id = 433,
+                            KategorijaId = 4,
+                            Naziv = "Artikal 433",
+                            Sifra = "8600000000433",
+                            StanjeNaLageru = 100
+                        },
+                        new
+                        {
+                            Id = 434,
+                            KategorijaId = 5,
+                            Naziv = "Artikal 434",
+                            Sifra = "8600000000434",
+                            StanjeNaLageru = 100
+                        },
+                        new
+                        {
+                            Id = 435,
+                            KategorijaId = 1,
+                            Naziv = "Artikal 435",
+                            Sifra = "8600000000435",
+                            StanjeNaLageru = 100
+                        },
+                        new
+                        {
+                            Id = 436,
+                            KategorijaId = 2,
+                            Naziv = "Artikal 436",
+                            Sifra = "8600000000436",
+                            StanjeNaLageru = 100
+                        },
+                        new
+                        {
+                            Id = 437,
+                            KategorijaId = 3,
+                            Naziv = "Artikal 437",
+                            Sifra = "8600000000437",
+                            StanjeNaLageru = 100
+                        },
+                        new
+                        {
+                            Id = 438,
+                            KategorijaId = 4,
+                            Naziv = "Artikal 438",
+                            Sifra = "8600000000438",
+                            StanjeNaLageru = 100
+                        },
+                        new
+                        {
+                            Id = 439,
+                            KategorijaId = 5,
+                            Naziv = "Artikal 439",
+                            Sifra = "8600000000439",
+                            StanjeNaLageru = 100
+                        },
+                        new
+                        {
+                            Id = 440,
+                            KategorijaId = 1,
+                            Naziv = "Artikal 440",
+                            Sifra = "8600000000440",
+                            StanjeNaLageru = 100
+                        },
+                        new
+                        {
+                            Id = 441,
+                            KategorijaId = 2,
+                            Naziv = "Artikal 441",
+                            Sifra = "8600000000441",
+                            StanjeNaLageru = 100
+                        },
+                        new
+                        {
+                            Id = 442,
+                            KategorijaId = 3,
+                            Naziv = "Artikal 442",
+                            Sifra = "8600000000442",
+                            StanjeNaLageru = 100
+                        },
+                        new
+                        {
+                            Id = 443,
+                            KategorijaId = 4,
+                            Naziv = "Artikal 443",
+                            Sifra = "8600000000443",
+                            StanjeNaLageru = 100
+                        },
+                        new
+                        {
+                            Id = 444,
+                            KategorijaId = 5,
+                            Naziv = "Artikal 444",
+                            Sifra = "8600000000444",
+                            StanjeNaLageru = 100
+                        },
+                        new
+                        {
+                            Id = 445,
+                            KategorijaId = 1,
+                            Naziv = "Artikal 445",
+                            Sifra = "8600000000445",
+                            StanjeNaLageru = 100
+                        },
+                        new
+                        {
+                            Id = 446,
+                            KategorijaId = 2,
+                            Naziv = "Artikal 446",
+                            Sifra = "8600000000446",
+                            StanjeNaLageru = 100
+                        },
+                        new
+                        {
+                            Id = 447,
+                            KategorijaId = 3,
+                            Naziv = "Artikal 447",
+                            Sifra = "8600000000447",
+                            StanjeNaLageru = 100
+                        },
+                        new
+                        {
+                            Id = 448,
+                            KategorijaId = 4,
+                            Naziv = "Artikal 448",
+                            Sifra = "8600000000448",
+                            StanjeNaLageru = 100
+                        },
+                        new
+                        {
+                            Id = 449,
+                            KategorijaId = 5,
+                            Naziv = "Artikal 449",
+                            Sifra = "8600000000449",
+                            StanjeNaLageru = 100
+                        },
+                        new
+                        {
+                            Id = 450,
+                            KategorijaId = 1,
+                            Naziv = "Artikal 450",
+                            Sifra = "8600000000450",
+                            StanjeNaLageru = 100
+                        },
+                        new
+                        {
+                            Id = 451,
+                            KategorijaId = 2,
+                            Naziv = "Artikal 451",
+                            Sifra = "8600000000451",
+                            StanjeNaLageru = 100
+                        },
+                        new
+                        {
+                            Id = 452,
+                            KategorijaId = 3,
+                            Naziv = "Artikal 452",
+                            Sifra = "8600000000452",
+                            StanjeNaLageru = 100
+                        },
+                        new
+                        {
+                            Id = 453,
+                            KategorijaId = 4,
+                            Naziv = "Artikal 453",
+                            Sifra = "8600000000453",
+                            StanjeNaLageru = 100
+                        },
+                        new
+                        {
+                            Id = 454,
+                            KategorijaId = 5,
+                            Naziv = "Artikal 454",
+                            Sifra = "8600000000454",
+                            StanjeNaLageru = 100
+                        },
+                        new
+                        {
+                            Id = 455,
+                            KategorijaId = 1,
+                            Naziv = "Artikal 455",
+                            Sifra = "8600000000455",
+                            StanjeNaLageru = 100
+                        },
+                        new
+                        {
+                            Id = 456,
+                            KategorijaId = 2,
+                            Naziv = "Artikal 456",
+                            Sifra = "8600000000456",
+                            StanjeNaLageru = 100
+                        },
+                        new
+                        {
+                            Id = 457,
+                            KategorijaId = 3,
+                            Naziv = "Artikal 457",
+                            Sifra = "8600000000457",
+                            StanjeNaLageru = 100
+                        },
+                        new
+                        {
+                            Id = 458,
+                            KategorijaId = 4,
+                            Naziv = "Artikal 458",
+                            Sifra = "8600000000458",
+                            StanjeNaLageru = 100
+                        },
+                        new
+                        {
+                            Id = 459,
+                            KategorijaId = 5,
+                            Naziv = "Artikal 459",
+                            Sifra = "8600000000459",
+                            StanjeNaLageru = 100
+                        },
+                        new
+                        {
+                            Id = 460,
+                            KategorijaId = 1,
+                            Naziv = "Artikal 460",
+                            Sifra = "8600000000460",
+                            StanjeNaLageru = 100
+                        },
+                        new
+                        {
+                            Id = 461,
+                            KategorijaId = 2,
+                            Naziv = "Artikal 461",
+                            Sifra = "8600000000461",
+                            StanjeNaLageru = 100
+                        },
+                        new
+                        {
+                            Id = 462,
+                            KategorijaId = 3,
+                            Naziv = "Artikal 462",
+                            Sifra = "8600000000462",
+                            StanjeNaLageru = 100
+                        },
+                        new
+                        {
+                            Id = 463,
+                            KategorijaId = 4,
+                            Naziv = "Artikal 463",
+                            Sifra = "8600000000463",
+                            StanjeNaLageru = 100
+                        },
+                        new
+                        {
+                            Id = 464,
+                            KategorijaId = 5,
+                            Naziv = "Artikal 464",
+                            Sifra = "8600000000464",
+                            StanjeNaLageru = 100
+                        },
+                        new
+                        {
+                            Id = 465,
+                            KategorijaId = 1,
+                            Naziv = "Artikal 465",
+                            Sifra = "8600000000465",
+                            StanjeNaLageru = 100
+                        },
+                        new
+                        {
+                            Id = 466,
+                            KategorijaId = 2,
+                            Naziv = "Artikal 466",
+                            Sifra = "8600000000466",
+                            StanjeNaLageru = 100
+                        },
+                        new
+                        {
+                            Id = 467,
+                            KategorijaId = 3,
+                            Naziv = "Artikal 467",
+                            Sifra = "8600000000467",
+                            StanjeNaLageru = 100
+                        },
+                        new
+                        {
+                            Id = 468,
+                            KategorijaId = 4,
+                            Naziv = "Artikal 468",
+                            Sifra = "8600000000468",
+                            StanjeNaLageru = 100
+                        },
+                        new
+                        {
+                            Id = 469,
+                            KategorijaId = 5,
+                            Naziv = "Artikal 469",
+                            Sifra = "8600000000469",
+                            StanjeNaLageru = 100
+                        },
+                        new
+                        {
+                            Id = 470,
+                            KategorijaId = 1,
+                            Naziv = "Artikal 470",
+                            Sifra = "8600000000470",
+                            StanjeNaLageru = 100
+                        },
+                        new
+                        {
+                            Id = 471,
+                            KategorijaId = 2,
+                            Naziv = "Artikal 471",
+                            Sifra = "8600000000471",
+                            StanjeNaLageru = 100
+                        },
+                        new
+                        {
+                            Id = 472,
+                            KategorijaId = 3,
+                            Naziv = "Artikal 472",
+                            Sifra = "8600000000472",
+                            StanjeNaLageru = 100
+                        },
+                        new
+                        {
+                            Id = 473,
+                            KategorijaId = 4,
+                            Naziv = "Artikal 473",
+                            Sifra = "8600000000473",
+                            StanjeNaLageru = 100
+                        },
+                        new
+                        {
+                            Id = 474,
+                            KategorijaId = 5,
+                            Naziv = "Artikal 474",
+                            Sifra = "8600000000474",
+                            StanjeNaLageru = 100
+                        },
+                        new
+                        {
+                            Id = 475,
+                            KategorijaId = 1,
+                            Naziv = "Artikal 475",
+                            Sifra = "8600000000475",
+                            StanjeNaLageru = 100
+                        },
+                        new
+                        {
+                            Id = 476,
+                            KategorijaId = 2,
+                            Naziv = "Artikal 476",
+                            Sifra = "8600000000476",
+                            StanjeNaLageru = 100
+                        },
+                        new
+                        {
+                            Id = 477,
+                            KategorijaId = 3,
+                            Naziv = "Artikal 477",
+                            Sifra = "8600000000477",
+                            StanjeNaLageru = 100
+                        },
+                        new
+                        {
+                            Id = 478,
+                            KategorijaId = 4,
+                            Naziv = "Artikal 478",
+                            Sifra = "8600000000478",
+                            StanjeNaLageru = 100
+                        },
+                        new
+                        {
+                            Id = 479,
+                            KategorijaId = 5,
+                            Naziv = "Artikal 479",
+                            Sifra = "8600000000479",
+                            StanjeNaLageru = 100
+                        },
+                        new
+                        {
+                            Id = 480,
+                            KategorijaId = 1,
+                            Naziv = "Artikal 480",
+                            Sifra = "8600000000480",
+                            StanjeNaLageru = 100
+                        },
+                        new
+                        {
+                            Id = 481,
+                            KategorijaId = 2,
+                            Naziv = "Artikal 481",
+                            Sifra = "8600000000481",
+                            StanjeNaLageru = 100
+                        },
+                        new
+                        {
+                            Id = 482,
+                            KategorijaId = 3,
+                            Naziv = "Artikal 482",
+                            Sifra = "8600000000482",
+                            StanjeNaLageru = 100
+                        },
+                        new
+                        {
+                            Id = 483,
+                            KategorijaId = 4,
+                            Naziv = "Artikal 483",
+                            Sifra = "8600000000483",
+                            StanjeNaLageru = 100
+                        },
+                        new
+                        {
+                            Id = 484,
+                            KategorijaId = 5,
+                            Naziv = "Artikal 484",
+                            Sifra = "8600000000484",
+                            StanjeNaLageru = 100
+                        },
+                        new
+                        {
+                            Id = 485,
+                            KategorijaId = 1,
+                            Naziv = "Artikal 485",
+                            Sifra = "8600000000485",
+                            StanjeNaLageru = 100
+                        },
+                        new
+                        {
+                            Id = 486,
+                            KategorijaId = 2,
+                            Naziv = "Artikal 486",
+                            Sifra = "8600000000486",
+                            StanjeNaLageru = 100
+                        },
+                        new
+                        {
+                            Id = 487,
+                            KategorijaId = 3,
+                            Naziv = "Artikal 487",
+                            Sifra = "8600000000487",
+                            StanjeNaLageru = 100
+                        },
+                        new
+                        {
+                            Id = 488,
+                            KategorijaId = 4,
+                            Naziv = "Artikal 488",
+                            Sifra = "8600000000488",
+                            StanjeNaLageru = 100
+                        },
+                        new
+                        {
+                            Id = 489,
+                            KategorijaId = 5,
+                            Naziv = "Artikal 489",
+                            Sifra = "8600000000489",
+                            StanjeNaLageru = 100
+                        },
+                        new
+                        {
+                            Id = 490,
+                            KategorijaId = 1,
+                            Naziv = "Artikal 490",
+                            Sifra = "8600000000490",
+                            StanjeNaLageru = 100
+                        },
+                        new
+                        {
+                            Id = 491,
+                            KategorijaId = 2,
+                            Naziv = "Artikal 491",
+                            Sifra = "8600000000491",
+                            StanjeNaLageru = 100
+                        },
+                        new
+                        {
+                            Id = 492,
+                            KategorijaId = 3,
+                            Naziv = "Artikal 492",
+                            Sifra = "8600000000492",
+                            StanjeNaLageru = 100
+                        },
+                        new
+                        {
+                            Id = 493,
+                            KategorijaId = 4,
+                            Naziv = "Artikal 493",
+                            Sifra = "8600000000493",
+                            StanjeNaLageru = 100
+                        },
+                        new
+                        {
+                            Id = 494,
+                            KategorijaId = 5,
+                            Naziv = "Artikal 494",
+                            Sifra = "8600000000494",
+                            StanjeNaLageru = 100
+                        },
+                        new
+                        {
+                            Id = 495,
+                            KategorijaId = 1,
+                            Naziv = "Artikal 495",
+                            Sifra = "8600000000495",
+                            StanjeNaLageru = 100
+                        },
+                        new
+                        {
+                            Id = 496,
+                            KategorijaId = 2,
+                            Naziv = "Artikal 496",
+                            Sifra = "8600000000496",
+                            StanjeNaLageru = 100
+                        },
+                        new
+                        {
+                            Id = 497,
+                            KategorijaId = 3,
+                            Naziv = "Artikal 497",
+                            Sifra = "8600000000497",
+                            StanjeNaLageru = 100
+                        },
+                        new
+                        {
+                            Id = 498,
+                            KategorijaId = 4,
+                            Naziv = "Artikal 498",
+                            Sifra = "8600000000498",
+                            StanjeNaLageru = 100
+                        },
+                        new
+                        {
+                            Id = 499,
+                            KategorijaId = 5,
+                            Naziv = "Artikal 499",
+                            Sifra = "8600000000499",
+                            StanjeNaLageru = 100
+                        },
+                        new
+                        {
+                            Id = 500,
+                            KategorijaId = 1,
+                            Naziv = "Artikal 500",
+                            Sifra = "8600000000500",
+                            StanjeNaLageru = 100
+                        });
                 });
 
             modelBuilder.Entity("Domain.Kategorija", b =>
@@ -78,6 +4080,33 @@ namespace Infrastructure.Migrations
                         .IsUnique();
 
                     b.ToTable("Kategorije");
+
+                    b.HasData(
+                        new
+                        {
+                            Id = 1,
+                            Naziv = "Prehrana"
+                        },
+                        new
+                        {
+                            Id = 2,
+                            Naziv = "Pice"
+                        },
+                        new
+                        {
+                            Id = 3,
+                            Naziv = "Higijena"
+                        },
+                        new
+                        {
+                            Id = 4,
+                            Naziv = "Kucna hemija"
+                        },
+                        new
+                        {
+                            Id = 5,
+                            Naziv = "Kancelarija"
+                        });
                 });
 
             modelBuilder.Entity("Domain.Popis", b =>

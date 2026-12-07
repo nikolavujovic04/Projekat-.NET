@@ -62,6 +62,29 @@ namespace Infrastructure
                     .WithMany()
                     .HasForeignKey(sp => sp.ArtikalId);
                 });
+
+            modelBuilder.Entity<Kategorija>()
+                .HasData(
+                new Kategorija { Id = 1, Naziv = "Prehrana" },
+                new Kategorija { Id = 2, Naziv = "Pice" },
+                new Kategorija { Id = 3, Naziv = "Higijena" },
+                new Kategorija { Id = 4, Naziv = "Kucna hemija" },
+                new Kategorija { Id = 5, Naziv = "Kancelarija" }
+                );
+
+            // 500 artikala za merenje (10, 100 i 500 stavki popisa).
+            // Pisati 500 objekata rucno nema smisla, pa ih pravimo petljom:
+            // Enumerable.Range(1, 500) daje brojeve 1..500, a Select od svakog broja pravi artikal.
+            // Vrednosti su uvek iste (bez DateTime.Now, Random...), jer HasData mora svaki put da da isti seed.
+            modelBuilder.Entity<Artikal>()
+                .HasData(Enumerable.Range(1, 500).Select(i => new Artikal
+                {
+                    Id = i,
+                    Sifra = $"86000000{i:D5}", // 8600000000001 ... 8600000000500 (13 cifara kao bar-kod)
+                    Naziv = $"Artikal {i}",
+                    StanjeNaLageru = 100,
+                    KategorijaId = (i % 5) + 1
+                }));
         }
     }
 }
