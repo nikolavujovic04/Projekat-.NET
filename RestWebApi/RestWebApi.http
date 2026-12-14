@@ -1,10 +1,30 @@
 @RestWebApi_HostAddress = http://localhost:5030
 
+### Prijava (200 i token; korisnici se prave pri pokretanju: admin/admin123, marko/marko123)
+POST {{RestWebApi_HostAddress}}/api/auth/login
+Content-Type: application/json
+
+{
+  "username": "marko",
+  "password": "marko123"
+}
+
+### Pogresna lozinka (400 - AuthException)
+POST {{RestWebApi_HostAddress}}/api/auth/login
+Content-Type: application/json
+
+{
+  "username": "marko",
+  "password": "pogresna"
+}
+
+###
+
 ### 1. Otvaranje popisa (201, vraca Id popisa)
 POST {{RestWebApi_HostAddress}}/api/popisi
 
 ### 2. Jedna stavka popisa: upisuje stavku i menja stanje (204)
-PUT {{RestWebApi_HostAddress}}/api/artikli/TEST001/stanje
+PUT {{RestWebApi_HostAddress}}/api/artikli/8600000000001/stanje
 Content-Type: application/json
 
 {
@@ -22,7 +42,7 @@ Content-Type: application/json
 }
 
 ### Negativna kolicina, bez popisa (400 - FluentValidation)
-PUT {{RestWebApi_HostAddress}}/api/artikli/TEST001/stanje
+PUT {{RestWebApi_HostAddress}}/api/artikli/8600000000001/stanje
 Content-Type: application/json
 
 {
