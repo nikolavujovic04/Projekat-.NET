@@ -1,9 +1,11 @@
-using Domain;
+﻿using Domain;
+using Microsoft.AspNetCore.Identity.EntityFrameworkCore;
 using Microsoft.EntityFrameworkCore;
 
 namespace Infrastructure
 {
-    public class MagacinContext : DbContext
+    // IdentityDbContext dodaje tabele za korisnike i role (AspNetUsers, AspNetRoles, ...)
+    public class MagacinContext : IdentityDbContext<Magacioner>
     {
         public DbSet<Artikal> Artikli { get; set; }
         public DbSet<Kategorija> Kategorije { get; set; }
@@ -18,6 +20,9 @@ namespace Infrastructure
 
         protected override void OnModelCreating(ModelBuilder modelBuilder)
         {
+            // Bez ovoga Identity tabele nemaju kljuceve i migracija ne prolazi
+            base.OnModelCreating(modelBuilder);
+
             modelBuilder.Entity<Artikal>()
                 .ToTable("Artikli", t => t.HasCheckConstraint("CK_Artikli_StanjeNaLageru", "[StanjeNaLageru] >= 0"));
 
