@@ -1,12 +1,14 @@
 using Application.Kategorije.Commands;
 using Application.Kategorije.Queries;
 using MediatR;
+using Microsoft.AspNetCore.Authorization;
 using Microsoft.AspNetCore.Mvc;
 
 namespace RestWebApi.Controllers
 {
     [Route("api/[controller]")] // api/kategorije
     [ApiController]
+    [Authorize(Roles = "Admin,Magacioner")]
     public class KategorijeController : ControllerBase
     {
         private readonly ISender sender;
@@ -22,6 +24,8 @@ namespace RestWebApi.Controllers
             return Ok(await sender.Send(new GetKategorijeQuery()));
         }
 
+        // Kategorije dodaje samo admin (vazi i pravilo sa klase, pa se moraju ispuniti oba)
+        [Authorize(Roles = "Admin")]
         [HttpPost]
         public async Task<IActionResult> KreirajKategoriju([FromBody] KreirajKategorijuCommand cmd)
         {

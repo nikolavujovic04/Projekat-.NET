@@ -1,12 +1,14 @@
 using Application.Popisi.Commands;
 using Application.Popisi.Queries;
 using MediatR;
+using Microsoft.AspNetCore.Authorization;
 using Microsoft.AspNetCore.Mvc;
 
 namespace RestWebApi.Controllers
 {
     [Route("api/[controller]")] // api/popisi
     [ApiController]
+    [Authorize(Roles = "Admin,Magacioner")]
     public class PopisiController : ControllerBase
     {
         private readonly ISender sender;

@@ -2,12 +2,14 @@ using Application.Artikli;
 using Application.Artikli.Commands;
 using Application.Artikli.Queries;
 using MediatR;
+using Microsoft.AspNetCore.Authorization;
 using Microsoft.AspNetCore.Mvc;
 
 namespace RestWebApi.Controllers
 {
     [Route("api/[controller]")] // api/artikli
     [ApiController]
+    [Authorize(Roles = "Admin,Magacioner")]
     public class ArtikliController : ControllerBase
     {
         private readonly ISender sender;

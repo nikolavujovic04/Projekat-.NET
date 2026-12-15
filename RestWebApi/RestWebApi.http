@@ -1,5 +1,10 @@
 @RestWebApi_HostAddress = http://localhost:5030
 
+# Tokeni iz prijave (POST api/auth/login). Token ne istice (ValidateLifetime = false),
+# pa vazi i posle restarta; ako ne radi, prijavi se ponovo i nalepi novi.
+@tokenMagacioner = eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJodHRwOi8vc2NoZW1hcy54bWxzb2FwLm9yZy93cy8yMDA1LzA1L2lkZW50aXR5L2NsYWltcy9uYW1lIjoibWFya28iLCJodHRwOi8vc2NoZW1hcy5taWNyb3NvZnQuY29tL3dzLzIwMDgvMDYvaWRlbnRpdHkvY2xhaW1zL3JvbGUiOiJNYWdhY2lvbmVyIn0.cYeTo2jCtI4JzjYJnysPrQLUaMILImB5rcMUKhUEEQw
+@tokenAdmin = eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJodHRwOi8vc2NoZW1hcy54bWxzb2FwLm9yZy93cy8yMDA1LzA1L2lkZW50aXR5L2NsYWltcy9uYW1lIjoiYWRtaW4iLCJodHRwOi8vc2NoZW1hcy5taWNyb3NvZnQuY29tL3dzLzIwMDgvMDYvaWRlbnRpdHkvY2xhaW1zL3JvbGUiOiJBZG1pbiJ9.2Zy9eByYjxfeVUwuhy0xPxamRezaKsUPUFOxaXTDwlY
+
 ### Prijava (200 i token; korisnici se prave pri pokretanju: admin/admin123, marko/marko123)
 POST {{RestWebApi_HostAddress}}/api/auth/login
 Content-Type: application/json
@@ -22,9 +27,11 @@ Content-Type: application/json
 
 ### 1. Otvaranje popisa (201, vraca Id popisa)
 POST {{RestWebApi_HostAddress}}/api/popisi
+Authorization: Bearer {{tokenMagacioner}}
 
 ### 2. Jedna stavka popisa: upisuje stavku i menja stanje (204)
 PUT {{RestWebApi_HostAddress}}/api/artikli/8600000000001/stanje
+Authorization: Bearer {{tokenMagacioner}}
 Content-Type: application/json
 
 {
@@ -34,6 +41,7 @@ Content-Type: application/json
 
 ### Nepostojeca sifra ili popis (404 - NotFoundException)
 PUT {{RestWebApi_HostAddress}}/api/artikli/NEPOSTOJI/stanje
+Authorization: Bearer {{tokenMagacioner}}
 Content-Type: application/json
 
 {
@@ -43,6 +51,7 @@ Content-Type: application/json
 
 ### Negativna kolicina, bez popisa (400 - FluentValidation)
 PUT {{RestWebApi_HostAddress}}/api/artikli/8600000000001/stanje
+Authorization: Bearer {{tokenMagacioner}}
 Content-Type: application/json
 
 {
@@ -53,6 +62,7 @@ Content-Type: application/json
 
 ### Batch: cela lista u jednom zahtevu (204)
 POST {{RestWebApi_HostAddress}}/api/artikli/popis
+Authorization: Bearer {{tokenMagacioner}}
 Content-Type: application/json
 
 {
@@ -65,6 +75,7 @@ Content-Type: application/json
 
 ### Batch sa nepostojecom sifrom (404, nista se ne upisuje)
 POST {{RestWebApi_HostAddress}}/api/artikli/popis
+Authorization: Bearer {{tokenMagacioner}}
 Content-Type: application/json
 
 {
@@ -79,24 +90,43 @@ Content-Type: application/json
 
 ### Artikal po sifri (200 ili 404)
 GET {{RestWebApi_HostAddress}}/api/artikli/8600000000017
+Authorization: Bearer {{tokenMagacioner}}
 
 ### Pretraga artikala (oba filtra su opciona)
 GET {{RestWebApi_HostAddress}}/api/artikli?naziv=Artikal 12&kategorijaId=3
+Authorization: Bearer {{tokenMagacioner}}
 
 ### Popis sa stavkama (200 ili 404)
 GET {{RestWebApi_HostAddress}}/api/popisi/1
+Authorization: Bearer {{tokenMagacioner}}
 
 ###
 
 ### Sve kategorije sa brojem artikala
 GET {{RestWebApi_HostAddress}}/api/kategorije
+Authorization: Bearer {{tokenMagacioner}}
 
-### Nova kategorija (201; isti naziv ponovo -> 400 "Kategorija vec postoji")
+### Nova kategorija, samo admin (201; isti naziv ponovo -> 400 "Kategorija vec postoji")
 POST {{RestWebApi_HostAddress}}/api/kategorije
+Authorization: Bearer {{tokenAdmin}}
 Content-Type: application/json
 
 {
   "naziv": "Alati"
 }
+
+###
+
+### Magacioner pokusava da doda kategoriju (403 - nema rolu Admin)
+POST {{RestWebApi_HostAddress}}/api/kategorije
+Content-Type: application/json
+Authorization: Bearer {{tokenMagacioner}}
+
+{
+  "naziv": "Alati 2"
+}
+
+### Bez tokena (401)
+GET {{RestWebApi_HostAddress}}/api/kategorije
 
 ###
