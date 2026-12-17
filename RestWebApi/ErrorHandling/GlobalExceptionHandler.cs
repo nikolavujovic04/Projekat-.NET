@@ -34,6 +34,15 @@ namespace RestWebApi.ErrorHandling
                     ).ExecuteAsync(httpContext);
                 return true;
             }
+            if (exception is RegistracijaException regEx)
+            {
+                await Results.Problem(
+                    title: "Registracija nije uspela",
+                    detail: regEx.Message,
+                    statusCode: StatusCodes.Status400BadRequest
+                    ).ExecuteAsync(httpContext);
+                return true;
+            }
             if (exception is FluentValidation.ValidationException valex)
             {
                 var errors = valex.Errors

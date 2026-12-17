@@ -23,6 +23,32 @@ Content-Type: application/json
   "password": "pogresna"
 }
 
+### Registracija novog magacionera, samo admin (201; isto ime ponovo -> 400 "Registracija nije uspela")
+POST {{RestWebApi_HostAddress}}/api/auth/register
+Authorization: Bearer {{tokenAdmin}}
+Content-Type: application/json
+
+{
+  "username": "jovan",
+  "password": "jovan123",
+  "ime": "Jovan",
+  "prezime": "Jovanovic",
+  "email": "jovan@magacin.com"
+}
+
+### Magacioner pokusava da registruje korisnika (403)
+POST {{RestWebApi_HostAddress}}/api/auth/register
+Authorization: Bearer {{tokenMagacioner}}
+Content-Type: application/json
+
+{
+  "username": "petar",
+  "password": "petar123",
+  "ime": "Petar",
+  "prezime": "Petrovic",
+  "email": "petar@magacin.com"
+}
+
 ###
 
 ### 1. Otvaranje popisa (201, vraca Id popisa)
